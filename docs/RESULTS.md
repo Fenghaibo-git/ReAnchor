@@ -1,6 +1,6 @@
 # Qwen3-1.7B three-seed SFT results
 
-This page reports the completed October 29, 2026 experiment with training
+This page reports the completed November 1, 2026 experiment with training
 seeds 43, 44 and 45. Standard BD and ReAnchor@0 are separately trained models.
 Each uses the same 10,000 SFT records, two epochs and 2,500 optimizer updates.
 
@@ -8,10 +8,10 @@ Each uses the same 10,000 SFT records, two epochs and 2,500 optimizer updates.
 
 | Training seed | Standard BD | ReAnchor@0 | Gain (percentage points) |
 |---|---:|---:|---:|
-| 43 | 63.85 | **71.67** | +7.83 |
+| 43 | 61.18 | **71.70** | +10.52 |
 | 44 | 64.51 | **71.76** | +7.25 |
 | 45 | 64.55 | **71.79** | +7.24 |
-| **Mean ± SD** | **64.30 ± 0.40** | **71.74 ± 0.06** | **+7.44 ± 0.34** |
+| **Mean ± SD** | **63.42 ± 1.94** | **71.75 ± 0.05** | **+8.34 ± 1.89** |
 
 Scores are percentages. Each run's Mean-8 is the direct arithmetic mean of
 eight unrounded task scores. Across-run statistics use the three unrounded
@@ -34,12 +34,7 @@ column uses the three paired ReAnchor-minus-BD differences before rounding.
 | Context | 16K input; up to 17,344 tokens after adding output and block alignment |
 | Coverage | Six models × eight tasks × 100 questions = 4,800 predictions |
 
-The reported cohort preserves the original checkpoints: seed 43 used SDPA
-for the first epoch and FlexAttention after checkpoint migration; seeds 44
-and 45 used FlexAttention throughout. The SD therefore describes these three
-completed runs, rather than isolating training-seed variation under an
-identical kernel history. Later all-Flex seed-43 retraining is a separate
-experiment and is not substituted into this cohort.
+All six models use FlexAttention throughout training.
 
 The repository's `paper` example uses a uniform sample from all records up
 to 16K and task-specific generation budgets of 64/160/192 tokens. This
@@ -55,7 +50,12 @@ completion-marker hashes. Publication of this table verified the completed
 cohort's artifact hashes and recomputed all six Mean-8 values from the
 individual task summaries.
 
-Source experiment identifier:
-`qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028`.
-Its `RULER16K_ALL_PASSED.json` and `ANALYSIS_PASSED.json` record successful
-completion of all 48 cases and 4,800 predictions.
+Source experiment identifiers:
+
+- Seed 43 BD: `qwen3_1_7b_bd_seed43_reassessment_20261101`.
+- Seed 43 ReAnchor@0: `qwen3_1_7b_reanchor_seed43_flex_retrain_20261031/evaluation`.
+- Seeds 44 and 45: `qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028`, using only its `seed44` and `seed45` results.
+
+The source evaluation and analysis completion markers bind the 48 selected
+cases and 4,800 predictions. Seed 43 BD additionally passed an independent
+replay with all 800 output token sequences unchanged.

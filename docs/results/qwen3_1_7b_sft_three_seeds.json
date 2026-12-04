@@ -1,8 +1,8 @@
 {
-  "schema": "reanchor-reported-sft-results-v1",
+  "schema": "reanchor-reported-sft-results-v2",
   "model": "Qwen/Qwen3-1.7B",
-  "experiment": "Three-seed SFT, original completed cohort",
-  "evaluation_completed": "2026-10-29",
+  "experiment": "Three-seed SFT used in the rebuttal; FlexAttention throughout",
+  "evaluation_completed": "2026-11-01",
   "training": {
     "seeds": [
       43,
@@ -23,9 +23,9 @@
     "warmup_steps": 75,
     "training_data_sha256": "5cde182f2449cb49dfe3bd4dd437b6140ce3804d71604a093a12e07233ba5483",
     "implementation_history": {
-      "43": "Original checkpoint pair; SDPA first epoch followed by FlexAttention after checkpoint migration.",
-      "44": "FlexAttention throughout.",
-      "45": "FlexAttention throughout."
+      "43": "Fresh training from Qwen3-1.7B with FlexAttention throughout.",
+      "44": "Fresh training from Qwen3-1.7B with FlexAttention throughout.",
+      "45": "Fresh training from Qwen3-1.7B with FlexAttention throughout."
     }
   },
   "evaluation": {
@@ -75,51 +75,53 @@
       "seed": 43,
       "conditions": {
         "bd": {
-          "mean_8": 63.84791666666666,
+          "mean_8": 61.17916666666667,
           "task_scores": {
-            "niah_single_2": 98.0,
-            "niah_multikey_1": 84.0,
-            "niah_multiquery": 93.25,
-            "niah_multivalue": 85.0,
-            "qa_1": 59.0,
-            "vt": 35.99999999999999,
-            "fwe": 40.33333333333332,
-            "cwe": 15.2
+            "niah_single_2": 96.0,
+            "niah_multikey_1": 87.0,
+            "niah_multiquery": 92.25,
+            "niah_multivalue": 80.25,
+            "qa_1": 50.0,
+            "vt": 31.199999999999996,
+            "fwe": 40.333333333333336,
+            "cwe": 12.399999999999999
           },
           "evaluated_checkpoint_files_sha256": {
             "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
             "config.json": "c5be411d5af5c4be3038c1df7a843e5e92ad4701d559427dce9bb3bfc56bfa53",
-            "model-00001-of-00002.safetensors": "62088e4cca1dd218bbe82848344021abde967c03acd250e24a1be934ce7e92d7",
-            "model-00002-of-00002.safetensors": "8a057941216ee979b3aabba6a662ffc61a5dfac0093bd263f9f458a0af46d76e",
+            "model-00001-of-00002.safetensors": "55aa3c618594d45ab1ac216a0899657df406e8195c3e9fe9dc6e416f583f68fc",
+            "model-00002-of-00002.safetensors": "c24cd3909311fae9c612a45dba222bcbf30685c53e269e6fe58474f08aeb56c5",
             "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
-          }
+          },
+          "evaluation_source": "qwen3_1_7b_bd_seed43_reassessment_20261101"
         },
         "reanchor0": {
-          "mean_8": 71.67291666666667,
+          "mean_8": 71.70208333333333,
           "task_scores": {
             "niah_single_2": 98.0,
-            "niah_multikey_1": 99.0,
-            "niah_multiquery": 93.0,
-            "niah_multivalue": 90.25,
-            "qa_1": 63.0,
-            "vt": 93.59999999999997,
-            "fwe": 34.333333333333336,
-            "cwe": 2.2
+            "niah_multikey_1": 98.0,
+            "niah_multiquery": 94.0,
+            "niah_multivalue": 91.25,
+            "qa_1": 64.0,
+            "vt": 93.39999999999998,
+            "fwe": 32.666666666666664,
+            "cwe": 2.3000000000000003
           },
           "evaluated_checkpoint_files_sha256": {
             "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
             "config.json": "23cfe57bc9cbfe72a6c9e8369e57419caa436e5fa28289e253d4ad40e931817c",
-            "model-00001-of-00002.safetensors": "6b34d3fd227bfd5ce12c3a89ab930347eb3d1befef829c9e83a4b889fa0b41cf",
-            "model-00002-of-00002.safetensors": "e880b48f98bf80467af945bc109b9b9247e1ecab25baf2a1411ebefe92c56c74",
+            "model-00001-of-00002.safetensors": "60674aab9a3600fd2a8494fc94b6b90884636b01fb8302f07019dd9be6d75759",
+            "model-00002-of-00002.safetensors": "cd1ca749a4fb85a7b4e3aed5b8a3e419bf33f04c061729e46025a658e81070cf",
             "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
-          }
+          },
+          "evaluation_source": "qwen3_1_7b_reanchor_seed43_flex_retrain_20261031/evaluation"
         }
       },
-      "reanchor0_minus_bd_pp": 7.825000000000003
+      "reanchor0_minus_bd_pp": 10.522916666666667
     },
     {
       "seed": 44,
@@ -144,7 +146,8 @@
             "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
-          }
+          },
+          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed44"
         },
         "reanchor0": {
           "mean_8": 71.76458333333333,
@@ -166,7 +169,8 @@
             "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
-          }
+          },
+          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed44"
         }
       },
       "reanchor0_minus_bd_pp": 7.25
@@ -194,7 +198,8 @@
             "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
-          }
+          },
+          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed45"
         },
         "reanchor0": {
           "mean_8": 71.79166666666667,
@@ -216,7 +221,8 @@
             "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
-          }
+          },
+          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed45"
         }
       },
       "reanchor0_minus_bd_pp": 7.239583333333329
@@ -224,35 +230,89 @@
   ],
   "aggregate": {
     "bd": {
-      "mean": 64.30486111111111,
-      "sample_standard_deviation": 0.39616944794050657
+      "mean": 63.41527777777778,
+      "sample_standard_deviation": 1.9366197970758061
     },
     "reanchor0": {
-      "mean": 71.74305555555556,
-      "sample_standard_deviation": 0.06223322695343183
+      "mean": 71.75277777777778,
+      "sample_standard_deviation": 0.04594368029728797
     },
     "reanchor0_minus_bd_pp": {
-      "mean": 7.438194444444444,
-      "sample_standard_deviation": 0.335023924657023
+      "mean": 8.337499999999999,
+      "sample_standard_deviation": 1.8926335176003966
     }
   },
   "provenance": {
-    "source_run": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028",
-    "source_files_sha256": {
-      "RULER16K_ALL_PASSED.json": "df18f0cc3b8b38ae5820872168a8ef5a44740b561d4f706007f2e8ff2c61e870",
-      "ANALYSIS_PASSED.json": "8dda9b666586ea51732fee4d7776bb6cdb59b638f54aae67e12109862ffa11ec",
-      "evaluation_contract.json": "474340df90fbcc036febb2b4d00feddd6fe08625c54f425a09bdb45378427499",
-      "models_bound.json": "01c507e64987a6dbf5462a47bca22373eb1182bc25f0e7875ba00aa19e4d6a9c",
-      "summary.json": "f902a3eb8f376f3df3c5b0bd2d45599d1669f04551e4050ec17c5e7d73946c8e",
-      "provenance.json": "d01034d34ee54c0ffc1dd3179f3d1fbc824bf7ab663f47ec0bfb88a260118665",
-      "seed43/RULER16K_PASSED.json": "5fcbcfa9a32a75bbf147e2c5f2475ae298f6208abe34cebebd9521093320e9e8",
-      "seed43/paired_summary.json": "b769b1c5d46022a3c95b61d71620169b210a4a3145ab229637d1ba624d4fac44",
-      "seed44/RULER16K_PASSED.json": "c33b37f9615fbadd6fd5c41a4d87a5b6eff495deb8b6bf9f68c1aa1f144e8cff",
-      "seed44/paired_summary.json": "7d40165c6c689edad1ce18586a4acb404b37651edcdfac99a658340b48255e4e",
-      "seed45/RULER16K_PASSED.json": "155bd8694bcd6a84eb03a0b11922821aaf8570993d32617c4976d2fee69941d7",
-      "seed45/paired_summary.json": "1860def03170f806843eca72a4179c0ef2d4e38acc8730480c2239b1ad0e55f3"
+    "result_selection": "Rebuttal results; all-Flex seed43 retraining plus the accepted seed44/45 runs",
+    "seed43_sources": {
+      "bd": {
+        "source_run": "qwen3_1_7b_bd_seed43_reassessment_20261101",
+        "relevant_seeds": [
+          43
+        ],
+        "relevant_method": "bd",
+        "source_files_sha256": {
+          "RULER16K_PASSED.json": "c1f7db248e0f8ac45a9f051fa3457b44407bbccf491a1e776f4de37f09d888b3",
+          "ANALYSIS_PASSED.json": "047b6a558ad29925c7f51479a487e6e583f3a1c76955078e6dd880a935548a06",
+          "summary.json": "6bb436990c5bb0b8cf4bd382658455b30ee70fd778b93f8948f09083206c80e3",
+          "RESULTS.md": "2044c452e506eb960cc47416fcfd0389ce3c869ffaca516773e462a5770c90e1",
+          "evaluation_contract.json": "e1fb2a9585729ed20dd2f9858247b0990dbc2fc8afa6cd38cd015d9d1d130bd9"
+        },
+        "case_summary_sha256": {
+          "cases/niah_single_2/bd/summary.json": "9da2b8d6b4485be90dc55787cb684f813fa2f59bd287ce914f6dd5e563a2b456",
+          "cases/niah_multikey_1/bd/summary.json": "fefef13f102b25c30b7db1ef0ac16c9026735b76517f4bd5cbe59c2d05be162d",
+          "cases/niah_multiquery/bd/summary.json": "a3d7df8289993798d740deb88413a474b592a8518e3ec5404c6ea0cc8d4f44fe",
+          "cases/niah_multivalue/bd/summary.json": "074b458a9c71aba7ed78aacb9b39c2a38d9ef5a99777fb97f681cd1c33b364f1",
+          "cases/qa_1/bd/summary.json": "c1be09794e44fe49ca8d3c4c29c3fa6b6f62a5c54195a1450b8b6d899311c2c0",
+          "cases/vt/bd/summary.json": "659c07ff0ea6a14f47a71eb102c7b2ede545605b928271e74fa6100f4dbcbbf4",
+          "cases/fwe/bd/summary.json": "d6acdfe6d990c505a95d1253f9dc8e87aa02d7a18aeea352ed956be4d9568963",
+          "cases/cwe/bd/summary.json": "ac5db6d6dd9d5b912501db7045fe0b9dbd59d2ac93fe1a4e8da009194175501d"
+        }
+      },
+      "reanchor0": {
+        "source_run": "qwen3_1_7b_reanchor_seed43_flex_retrain_20261031/evaluation",
+        "relevant_seeds": [
+          43
+        ],
+        "relevant_method": "reanchor0",
+        "source_files_sha256": {
+          "RULER16K_PASSED.json": "c71d9ec2afc4476aaa3954db818fa91aa0df938aebcead5abc7979c6c7e1fb51",
+          "ANALYSIS_PASSED.json": "6658236fd8e3b78f16bc26ce11afe37e5595bbfef9293fcc8bb82dd12a66fbbe",
+          "summary.json": "5134687ddc63d396d08f3a39bc5fd5c3d8c3c697a819588b43f3ab6e76bb63f0",
+          "RESULTS.md": "9adc41e129baf0f8891e08b41fdb97553b98a7237eca447dceb7fc5f7c92b12f",
+          "evaluation_contract.json": "0c420bb3e43efcda9e7ff998320d712b004cb6c7fbbf7d573be06a9f324a1773"
+        },
+        "case_summary_sha256": {
+          "cases/niah_single_2/reanchor/summary.json": "2eb32b84353eef0a475ed7eb7ddcfcea0255c3063103266b2e5186f9a039863b",
+          "cases/niah_multikey_1/reanchor/summary.json": "f6c0abb39a92597b5a935f998f02fad2e36b434ef2e469c4f5090f7516bdce34",
+          "cases/niah_multiquery/reanchor/summary.json": "82fb4bb31c4edc618db4b424c9d48d5adfc846a31c4a19399eb26fe5f5744434",
+          "cases/niah_multivalue/reanchor/summary.json": "48fb01a0847dbd006a1c861fce1d6a5442ceaa062f7f77a0e2e7e0bf4df22306",
+          "cases/qa_1/reanchor/summary.json": "ac941673b190b001f05239ba594a3fa0093080858a6b661d6d112da326d71f85",
+          "cases/vt/reanchor/summary.json": "6020bb4d12e7b4c5b21e04c0176e7817c4108a087aad72659e4bba7e9ad85c57",
+          "cases/fwe/reanchor/summary.json": "7a717520cebb2eff33372d78c8af06b9b2fa20fc4d8a4c309d47729f0b61a551",
+          "cases/cwe/reanchor/summary.json": "84f98393c110f6f93fd5e245bb0b1e60f5d37dd8c9e04576655c266d30260d96"
+        }
+      }
+    },
+    "seed44_seed45_source": {
+      "source_run": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028",
+      "relevant_seeds": [
+        44,
+        45
+      ],
+      "source_files_sha256": {
+        "RULER16K_ALL_PASSED.json": "df18f0cc3b8b38ae5820872168a8ef5a44740b561d4f706007f2e8ff2c61e870",
+        "ANALYSIS_PASSED.json": "8dda9b666586ea51732fee4d7776bb6cdb59b638f54aae67e12109862ffa11ec",
+        "evaluation_contract.json": "474340df90fbcc036febb2b4d00feddd6fe08625c54f425a09bdb45378427499",
+        "models_bound.json": "01c507e64987a6dbf5462a47bca22373eb1182bc25f0e7875ba00aa19e4d6a9c",
+        "seed44/RULER16K_PASSED.json": "c33b37f9615fbadd6fd5c41a4d87a5b6eff495deb8b6bf9f68c1aa1f144e8cff",
+        "seed44/paired_summary.json": "7d40165c6c689edad1ce18586a4acb404b37651edcdfac99a658340b48255e4e",
+        "seed45/RULER16K_PASSED.json": "155bd8694bcd6a84eb03a0b11922821aaf8570993d32617c4976d2fee69941d7",
+        "seed45/paired_summary.json": "1860def03170f806843eca72a4179c0ef2d4e38acc8730480c2239b1ad0e55f3"
+      }
     },
     "verified_case_summaries": 48,
-    "later_seed43_retrains_included": false
+    "seed43_independent_replay_identical_predictions": 800,
+    "later_seed43_retrains_included": true
   }
 }

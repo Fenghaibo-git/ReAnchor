@@ -19,14 +19,14 @@ and a maximum of 1,024 new tokens. Higher Mean-8 is better.
 
 | Training seed | Standard BD | ReAnchor@0 | Gain (percentage points) |
 |---|---:|---:|---:|
-| 43 | 63.85 | **71.67** | +7.83 |
+| 43 | 61.18 | **71.70** | +10.52 |
 | 44 | 64.51 | **71.76** | +7.25 |
 | 45 | 64.55 | **71.79** | +7.24 |
-| **Mean ± SD** | **64.30 ± 0.40** | **71.74 ± 0.06** | **+7.44 ± 0.34** |
+| **Mean ± SD** | **63.42 ± 1.94** | **71.75 ± 0.05** | **+8.34 ± 1.89** |
 
 Mean-8 is the direct average of eight unrounded task percentages. SD is the
 sample standard deviation across the three reported runs. These results are
-from the experiment completed on October 29, 2026. Per-task scores,
+from the experiment completed on November 1, 2026. Per-task scores,
 checkpoint identities and settings are in [Results and protocol](docs/RESULTS.md).
 The one-command `paper` profile below uses the paper's uniform ≤16K data
 selection; its configuration is documented in [PROTOCOL.md](docs/PROTOCOL.md).
