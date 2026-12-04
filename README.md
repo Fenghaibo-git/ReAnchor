@@ -10,12 +10,26 @@ weights, and evaluate the same eight RULER tasks. ReAnchor changes one query
 row to self-only attention; other query rows and the visible anchor column
 are preserved. Training applies the change to both views of `[noisy, clean]`.
 
-The default recipe follows the recorded paper settings. The original paper's
-complete sample IDs, evaluated prompts and checkpoint-to-table mapping were
-not archived. **The scripts reproduce a specified training/evaluation
-procedure; they do not guarantee the historical table scores.** All choices
-made where the historical protocol is incomplete are listed in
-[PROTOCOL.md](docs/PROTOCOL.md).
+## Results
+
+**Qwen3-1.7B, three-seed SFT experiment.** Standard BD and ReAnchor@0 were
+trained separately for 2,500 updates on the same 10,000 long-context records
+(12K–16K). Evaluation uses eight RULER-16K tasks with 100 questions per task
+and a maximum of 1,024 new tokens. Higher Mean-8 is better.
+
+| Training seed | Standard BD | ReAnchor@0 | Gain (percentage points) |
+|---|---:|---:|---:|
+| 43 | 63.85 | **71.67** | +7.83 |
+| 44 | 64.51 | **71.76** | +7.25 |
+| 45 | 64.55 | **71.79** | +7.24 |
+| **Mean ± SD** | **64.30 ± 0.40** | **71.74 ± 0.06** | **+7.44 ± 0.34** |
+
+Mean-8 is the direct average of eight unrounded task percentages. SD is the
+sample standard deviation across the three reported runs. These results are
+from the experiment completed on October 29, 2026. Per-task scores,
+checkpoint identities and settings are in [Results and protocol](docs/RESULTS.md).
+The one-command `paper` profile below uses the paper's uniform ≤16K data
+selection; its configuration is documented in [PROTOCOL.md](docs/PROTOCOL.md).
 
 ## Install
 

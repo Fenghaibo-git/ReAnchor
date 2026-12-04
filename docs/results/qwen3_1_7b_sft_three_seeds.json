@@ -1,0 +1,258 @@
+{
+  "schema": "reanchor-reported-sft-results-v1",
+  "model": "Qwen/Qwen3-1.7B",
+  "experiment": "Three-seed SFT, original completed cohort",
+  "evaluation_completed": "2026-10-29",
+  "training": {
+    "seeds": [
+      43,
+      44,
+      45
+    ],
+    "records": 10000,
+    "native_token_length_min": 12288,
+    "native_token_length_max": 16383,
+    "training_token_cap": 16384,
+    "epochs": 2,
+    "optimizer_steps": 2500,
+    "global_batch_size": 8,
+    "micro_batch_size_per_gpu": 1,
+    "data_parallel_size": 8,
+    "accumulation_steps": 1,
+    "peak_learning_rate": 1e-05,
+    "warmup_steps": 75,
+    "training_data_sha256": "5cde182f2449cb49dfe3bd4dd437b6140ce3804d71604a093a12e07233ba5483",
+    "implementation_history": {
+      "43": "Original checkpoint pair; SDPA first epoch followed by FlexAttention after checkpoint migration.",
+      "44": "FlexAttention throughout.",
+      "45": "FlexAttention throughout."
+    }
+  },
+  "evaluation": {
+    "tasks": [
+      "niah_single_2",
+      "niah_multikey_1",
+      "niah_multiquery",
+      "niah_multivalue",
+      "qa_1",
+      "vt",
+      "fwe",
+      "cwe"
+    ],
+    "questions_per_task": 100,
+    "questions_per_model": 800,
+    "total_predictions": 4800,
+    "seed": 42,
+    "max_new_tokens": 1024,
+    "block_length": 32,
+    "dtype": "float32",
+    "threshold": 0.95,
+    "cache": "prefix",
+    "prefill_chunk_size": 2048,
+    "batch_size": 1,
+    "thinking": false,
+    "eos_policy": "natural early stopping",
+    "context_definition": "16K input; up to 17344 block-aligned total tokens including output",
+    "input_files_sha256": {
+      "niah_single_2": "be51b23417464810c8d09dc59219ebcd8a973c63d3a1a67c41e057d0126b1b1e",
+      "niah_multikey_1": "295efc4e966befcfffd94eae09f6b7bf4208d0d2b050eba6f0e0781d4ffb14f3",
+      "niah_multiquery": "b492acdef14399aa20f7e7e7587a8d988ad10cb5d41a15e2000de5cfc6e2b7b5",
+      "niah_multivalue": "470e8a574ed5cb52ecc054cce332f017ad9f2ebfd9ff99cfb84c361ea398746c",
+      "qa_1": "c803fd468f3b9f32e3d26df8c96ddea254266ad5733be7089d8df0cea78a2340",
+      "vt": "6d449a165b6a659864e28407edbe375956ad7fcd0a60d6315b1d23d8e3ca593d",
+      "fwe": "8f41982ee1ee48da2691ec37a77549a144e73b85f9a866f4f91a9f9c82854e6f",
+      "cwe": "23069424e0806d27f628e71ae8827d8ccab2a6dc1c8765e7ecc0bef48808c2f8"
+    }
+  },
+  "aggregation": {
+    "within_run": "unweighted arithmetic mean of eight unrounded task percentages",
+    "across_runs": "unweighted arithmetic mean across seeds 43, 44 and 45",
+    "dispersion": "sample standard deviation across the three reported runs, ddof=1",
+    "delta_unit": "percentage points"
+  },
+  "results": [
+    {
+      "seed": 43,
+      "conditions": {
+        "bd": {
+          "mean_8": 63.84791666666666,
+          "task_scores": {
+            "niah_single_2": 98.0,
+            "niah_multikey_1": 84.0,
+            "niah_multiquery": 93.25,
+            "niah_multivalue": 85.0,
+            "qa_1": 59.0,
+            "vt": 35.99999999999999,
+            "fwe": 40.33333333333332,
+            "cwe": 15.2
+          },
+          "evaluated_checkpoint_files_sha256": {
+            "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+            "config.json": "c5be411d5af5c4be3038c1df7a843e5e92ad4701d559427dce9bb3bfc56bfa53",
+            "model-00001-of-00002.safetensors": "62088e4cca1dd218bbe82848344021abde967c03acd250e24a1be934ce7e92d7",
+            "model-00002-of-00002.safetensors": "8a057941216ee979b3aabba6a662ffc61a5dfac0093bd263f9f458a0af46d76e",
+            "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+            "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
+            "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
+          }
+        },
+        "reanchor0": {
+          "mean_8": 71.67291666666667,
+          "task_scores": {
+            "niah_single_2": 98.0,
+            "niah_multikey_1": 99.0,
+            "niah_multiquery": 93.0,
+            "niah_multivalue": 90.25,
+            "qa_1": 63.0,
+            "vt": 93.59999999999997,
+            "fwe": 34.333333333333336,
+            "cwe": 2.2
+          },
+          "evaluated_checkpoint_files_sha256": {
+            "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+            "config.json": "23cfe57bc9cbfe72a6c9e8369e57419caa436e5fa28289e253d4ad40e931817c",
+            "model-00001-of-00002.safetensors": "6b34d3fd227bfd5ce12c3a89ab930347eb3d1befef829c9e83a4b889fa0b41cf",
+            "model-00002-of-00002.safetensors": "e880b48f98bf80467af945bc109b9b9247e1ecab25baf2a1411ebefe92c56c74",
+            "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+            "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
+            "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
+          }
+        }
+      },
+      "reanchor0_minus_bd_pp": 7.825000000000003
+    },
+    {
+      "seed": 44,
+      "conditions": {
+        "bd": {
+          "mean_8": 64.51458333333333,
+          "task_scores": {
+            "niah_single_2": 99.0,
+            "niah_multikey_1": 82.0,
+            "niah_multiquery": 93.25,
+            "niah_multivalue": 82.5,
+            "qa_1": 72.0,
+            "vt": 36.6,
+            "fwe": 45.6666666666667,
+            "cwe": 5.1
+          },
+          "evaluated_checkpoint_files_sha256": {
+            "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+            "config.json": "c5be411d5af5c4be3038c1df7a843e5e92ad4701d559427dce9bb3bfc56bfa53",
+            "model-00001-of-00002.safetensors": "02d3a724821cde68a554b04a9bae339aa15c15d780ab25d29b9b404addc8bf91",
+            "model-00002-of-00002.safetensors": "20b8cc9e4dc37526a24860d5917072abc2e9636a12759c7b89cc28f4d8f25be2",
+            "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+            "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
+            "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
+          }
+        },
+        "reanchor0": {
+          "mean_8": 71.76458333333333,
+          "task_scores": {
+            "niah_single_2": 98.0,
+            "niah_multikey_1": 97.0,
+            "niah_multiquery": 94.5,
+            "niah_multivalue": 95.75,
+            "qa_1": 57.0,
+            "vt": 91.6,
+            "fwe": 38.66666666666668,
+            "cwe": 1.6
+          },
+          "evaluated_checkpoint_files_sha256": {
+            "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+            "config.json": "23cfe57bc9cbfe72a6c9e8369e57419caa436e5fa28289e253d4ad40e931817c",
+            "model-00001-of-00002.safetensors": "089b2833461f8a453983147a1de9c60f8e3e9db84c2f04772cb7ba62cef339f8",
+            "model-00002-of-00002.safetensors": "e79ccceb3101e3cb291dac435b07dc651e1b9479635654b13cfb4e8acafe215f",
+            "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+            "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
+            "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
+          }
+        }
+      },
+      "reanchor0_minus_bd_pp": 7.25
+    },
+    {
+      "seed": 45,
+      "conditions": {
+        "bd": {
+          "mean_8": 64.55208333333334,
+          "task_scores": {
+            "niah_single_2": 98.0,
+            "niah_multikey_1": 77.0,
+            "niah_multiquery": 93.0,
+            "niah_multivalue": 76.75,
+            "qa_1": 64.0,
+            "vt": 61.60000000000001,
+            "fwe": 43.666666666666686,
+            "cwe": 2.4000000000000004
+          },
+          "evaluated_checkpoint_files_sha256": {
+            "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+            "config.json": "c5be411d5af5c4be3038c1df7a843e5e92ad4701d559427dce9bb3bfc56bfa53",
+            "model-00001-of-00002.safetensors": "892c8d7a2046a2ce9486e79fa6ca14b047f001c524ad36eeff94161449b5841c",
+            "model-00002-of-00002.safetensors": "9654b174c39f4ac8e1ea0fcd3b11818cc3b6ba9277539a364235b173316d9237",
+            "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+            "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
+            "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
+          }
+        },
+        "reanchor0": {
+          "mean_8": 71.79166666666667,
+          "task_scores": {
+            "niah_single_2": 99.0,
+            "niah_multikey_1": 98.0,
+            "niah_multiquery": 92.25,
+            "niah_multivalue": 93.75,
+            "qa_1": 64.0,
+            "vt": 89.79999999999998,
+            "fwe": 36.33333333333335,
+            "cwe": 1.2000000000000002
+          },
+          "evaluated_checkpoint_files_sha256": {
+            "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+            "config.json": "23cfe57bc9cbfe72a6c9e8369e57419caa436e5fa28289e253d4ad40e931817c",
+            "model-00001-of-00002.safetensors": "d1ce85ca674c322c2fe8a5ec1a5cbf57aeca3aaa8754627d74693fbf64afff68",
+            "model-00002-of-00002.safetensors": "c4441fdd4d9bfc80c52935121ecdab8950bc41ba5b3f75b284e88a2aa4d0f546",
+            "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+            "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
+            "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
+          }
+        }
+      },
+      "reanchor0_minus_bd_pp": 7.239583333333329
+    }
+  ],
+  "aggregate": {
+    "bd": {
+      "mean": 64.30486111111111,
+      "sample_standard_deviation": 0.39616944794050657
+    },
+    "reanchor0": {
+      "mean": 71.74305555555556,
+      "sample_standard_deviation": 0.06223322695343183
+    },
+    "reanchor0_minus_bd_pp": {
+      "mean": 7.438194444444444,
+      "sample_standard_deviation": 0.335023924657023
+    }
+  },
+  "provenance": {
+    "source_run": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028",
+    "source_files_sha256": {
+      "RULER16K_ALL_PASSED.json": "df18f0cc3b8b38ae5820872168a8ef5a44740b561d4f706007f2e8ff2c61e870",
+      "ANALYSIS_PASSED.json": "8dda9b666586ea51732fee4d7776bb6cdb59b638f54aae67e12109862ffa11ec",
+      "evaluation_contract.json": "474340df90fbcc036febb2b4d00feddd6fe08625c54f425a09bdb45378427499",
+      "models_bound.json": "01c507e64987a6dbf5462a47bca22373eb1182bc25f0e7875ba00aa19e4d6a9c",
+      "summary.json": "f902a3eb8f376f3df3c5b0bd2d45599d1669f04551e4050ec17c5e7d73946c8e",
+      "provenance.json": "d01034d34ee54c0ffc1dd3179f3d1fbc824bf7ab663f47ec0bfb88a260118665",
+      "seed43/RULER16K_PASSED.json": "5fcbcfa9a32a75bbf147e2c5f2475ae298f6208abe34cebebd9521093320e9e8",
+      "seed43/paired_summary.json": "b769b1c5d46022a3c95b61d71620169b210a4a3145ab229637d1ba624d4fac44",
+      "seed44/RULER16K_PASSED.json": "c33b37f9615fbadd6fd5c41a4d87a5b6eff495deb8b6bf9f68c1aa1f144e8cff",
+      "seed44/paired_summary.json": "7d40165c6c689edad1ce18586a4acb404b37651edcdfac99a658340b48255e4e",
+      "seed45/RULER16K_PASSED.json": "155bd8694bcd6a84eb03a0b11922821aaf8570993d32617c4976d2fee69941d7",
+      "seed45/paired_summary.json": "1860def03170f806843eca72a4179c0ef2d4e38acc8730480c2239b1ad0e55f3"
+    },
+    "verified_case_summaries": 48,
+    "later_seed43_retrains_included": false
+  }
+}
