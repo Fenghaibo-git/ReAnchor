@@ -1,0 +1,2315 @@
+{
+  "origins": {
+    "VeOmni": {
+      "commit": "65e97f4839a7fdbde26d37fc85e0a0a7fa25e7fe"
+    },
+    "dInfer": {
+      "commit": "23a9e7e0ad4ad284c63d59a38afedf1e6f1eec47"
+    },
+    "OpenCompass": {
+      "commit": "ade472440cdf0fb8064b4d0ee57102d8e0c06523"
+    }
+  },
+  "files": [
+    {
+      "path": "vendor/veomni/veomni/__init__.py",
+      "source": "VeOmni/veomni/__init__.py",
+      "source_sha256": "fd965658a108911ad73893510106be94e24f7ace9b1e101ecf540cd4cd8d42b5"
+    },
+    {
+      "path": "vendor/veomni/veomni/_version.py",
+      "source": "VeOmni/veomni/_version.py",
+      "source_sha256": "9e5943ac7d23c8284cbae62b2b4082e7989304a50d4d48de8ed730c72505d844"
+    },
+    {
+      "path": "vendor/veomni/veomni/arguments/__init__.py",
+      "source": "VeOmni/veomni/arguments/__init__.py",
+      "source_sha256": "cf5b37948a899a92e72d1ccd425996bba323496aa7547fb475fdf7e097a91a56"
+    },
+    {
+      "path": "vendor/veomni/veomni/arguments/arguments_types.py",
+      "source": "VeOmni/veomni/arguments/arguments_types.py",
+      "source_sha256": "78c312de2c44a412c51697392c15e213a9a7010568c480f7c492fddc50da1ab8"
+    },
+    {
+      "path": "vendor/veomni/veomni/arguments/parser.py",
+      "source": "VeOmni/veomni/arguments/parser.py",
+      "source_sha256": "270cb30abdc420eba80541aba8e2e3e5ce958a570a5bc305d393441f73ef7ef1"
+    },
+    {
+      "path": "vendor/veomni/veomni/checkpoint/__init__.py",
+      "source": "VeOmni/veomni/checkpoint/__init__.py",
+      "source_sha256": "098c9589013bb212145656fdf3bd3d23cd742c829f76cd45688477ebe13ba2d8"
+    },
+    {
+      "path": "vendor/veomni/veomni/checkpoint/checkpointer.py",
+      "source": "VeOmni/veomni/checkpoint/checkpointer.py",
+      "source_sha256": "5fec2655e006d1a66d18e6bd5d9aa071c42cf31e3e1de81c768d280dfb8cef53"
+    },
+    {
+      "path": "vendor/veomni/veomni/checkpoint/dcp_checkpointer.py",
+      "source": "VeOmni/veomni/checkpoint/dcp_checkpointer.py",
+      "source_sha256": "ff7c9195b41858fc060b4abecad2f37113b09e050df5973049cba9d75d2d619c"
+    },
+    {
+      "path": "vendor/veomni/veomni/checkpoint/dcp_consolidation.py",
+      "source": "VeOmni/veomni/checkpoint/dcp_consolidation.py",
+      "source_sha256": "09e2e9b3a710e019d9642da4fc9638fb16c4f39360b36004b54a5f3987e97c92"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/__init__.py",
+      "source": "VeOmni/veomni/data/__init__.py",
+      "source_sha256": "07f443b1a7393211eabcea022fb47b2f33f3323f7c1b9af4dd50a9019d93f32a"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/chat_template.py",
+      "source": "VeOmni/veomni/data/chat_template.py",
+      "source_sha256": "6b83723fbabcca2c0a5a71287685e1c1699ca05f5c3200eb977ace293406912a"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/data_collator.py",
+      "source": "VeOmni/veomni/data/data_collator.py",
+      "source_sha256": "d7f705df5cc81b0cd741b7f29042ba519d2f4ccd982afe6121e65f759f984723"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/data_loader.py",
+      "source": "VeOmni/veomni/data/data_loader.py",
+      "source_sha256": "f7fb5799cf7eb4b320652399315a2cbf82eea3707e042d0b4f55a00b4dee9e57"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/data_transform.py",
+      "source": "VeOmni/veomni/data/data_transform.py",
+      "source_sha256": "fb5f0eb30b2427be7a562cc491a395961ea1e7751312dbbce2dfdb491c5d300f"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/dataset.py",
+      "source": "VeOmni/veomni/data/dataset.py",
+      "source_sha256": "37d97918432609df4eecfff763f07bec5c4f6f76c91ab9938f4cae25bdb1ab61"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/dummy_dataset.py",
+      "source": "VeOmni/veomni/data/dummy_dataset.py",
+      "source_sha256": "41541fe6e908ff131d7ab72b15d760b0003a5b421e13bfb088a8acc91b2222cf"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/dynamic_batching.py",
+      "source": "VeOmni/veomni/data/dynamic_batching.py",
+      "source_sha256": "a460d6c93dd10172a7f9c10df9098c58fc21ee91ccb3f02e672bdd127f4f2402"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/diffusion/data_loader.py",
+      "source": "VeOmni/veomni/data/diffusion/data_loader.py",
+      "source_sha256": "51a4af2ca2569fe58d437139561d0d716d794087eb85cbac7f29f6467454e3db"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/diffusion/dataset.py",
+      "source": "VeOmni/veomni/data/diffusion/dataset.py",
+      "source_sha256": "ea12561df8c8608bdfcd67d7c01078a20e2d890629bcfd5a9429c8b93343620b"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/diffusion/preprocess/origin_dataset.py",
+      "source": "VeOmni/veomni/data/diffusion/preprocess/origin_dataset.py",
+      "source_sha256": "1ebd6ae6c522f91c43056eeb092b7ff63310a2fa2d4198e592ad1a14b10e2e71"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/__init__.py",
+      "source": "VeOmni/veomni/data/multimodal/__init__.py",
+      "source_sha256": "e9ef859210598974a77b762d88b18b7cd7f1dda46747bedc28a0c26b734b15a5"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/audio_utils.py",
+      "source": "VeOmni/veomni/data/multimodal/audio_utils.py",
+      "source_sha256": "5c64c1383f75e40338109657a8e174e5f06ada5e648ac9f636a3b2c4c0112553"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/image_utils.py",
+      "source": "VeOmni/veomni/data/multimodal/image_utils.py",
+      "source_sha256": "5bd60cf5bc5077ad5c0148efee95f28ed7c4d3ba2dcee442199dca5b23f40649"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/multimodal_chat_template.py",
+      "source": "VeOmni/veomni/data/multimodal/multimodal_chat_template.py",
+      "source_sha256": "a219cfb1d57179ecb08213cd551a4b4585ec7370478cbdfd8d8e8098b6ac89fa"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/multimodal_transform.py",
+      "source": "VeOmni/veomni/data/multimodal/multimodal_transform.py",
+      "source_sha256": "5f956966754b40ed85e70f5e60efc83f2edb849ea6c412cc57e640d6e105d2c9"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/preprocess.py",
+      "source": "VeOmni/veomni/data/multimodal/preprocess.py",
+      "source_sha256": "51524b1c67ecb466904f5a3bb7e71a62f8007bbc8520d0e66e044ad6fb7fd2ed"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/video_utils.py",
+      "source": "VeOmni/veomni/data/multimodal/video_utils.py",
+      "source_sha256": "c8d2514dffd242e3cd5ce0712f617b03e738206e4ced9e575da302c7097552cf"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/dit/data_transform.py",
+      "source": "VeOmni/veomni/data/multimodal/dit/data_transform.py",
+      "source_sha256": "c5c32fa9e33ce4af793f64be1b11f60878323745f56eceaf26ee9fcefa356443"
+    },
+    {
+      "path": "vendor/veomni/veomni/data/multimodal/dit/preprocess.py",
+      "source": "VeOmni/veomni/data/multimodal/dit/preprocess.py",
+      "source_sha256": "3b1964203b02bb16efd77f2c9e302c6270ad7f3db8eeee856b5a507144f67a53"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/__init__.py",
+      "source": "VeOmni/veomni/distributed/__init__.py",
+      "source_sha256": "ced14be479d27e864cf3557c37d8abe00d2204ba6c030620bf48ea85e25a5921"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/checkpoint.py",
+      "source": "VeOmni/veomni/distributed/checkpoint.py",
+      "source_sha256": "e6c98c3ed48849d79d1f981ab65b8f19011120391ef8f4734e13bf8b12630f8d"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/clip_grad_norm.py",
+      "source": "VeOmni/veomni/distributed/clip_grad_norm.py",
+      "source_sha256": "49c2698780a18d27b32162c82a0ec5ca4e3a285dad40f4581c7b441f484a580a"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/offloading.py",
+      "source": "VeOmni/veomni/distributed/offloading.py",
+      "source_sha256": "4c9f66ba8acf891a8811a20a4938460f691800a9e2cd63e3ac19172f4ec28a40"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/parallel_plan.py",
+      "source": "VeOmni/veomni/distributed/parallel_plan.py",
+      "source_sha256": "7adaa6c1285b916958c5a1fc6d0d5b70c69296047c226d16d97735321e492ee5"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/parallel_state.py",
+      "source": "VeOmni/veomni/distributed/parallel_state.py",
+      "source_sha256": "8b44c9bb9c9324cb796457987662cf78f9d1567b3a90f98ae3482b611e3ac1d9"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/torch_parallelize.py",
+      "source": "VeOmni/veomni/distributed/torch_parallelize.py",
+      "source_sha256": "3b9fa5283d5bb3d2cecf85bce4fa400911d31c776bd8f07dbfaa32a186906830"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/utils.py",
+      "source": "VeOmni/veomni/distributed/utils.py",
+      "source_sha256": "cc6d19e9bff1c842b23c21bf483c07dc8a97d9a73d2941d0ff3aee803f8f9b72"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/fsdp2/__init__.py",
+      "source": "VeOmni/veomni/distributed/fsdp2/__init__.py",
+      "source_sha256": "c40bb7d34178c8859b01844f2688b9f82c144641184939df338446d11a94ba6d"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/fsdp2/clip_grad_norm.py",
+      "source": "VeOmni/veomni/distributed/fsdp2/clip_grad_norm.py",
+      "source_sha256": "d61bbf547be1b015e9565475b2fc3cc7523e44a34002da6fe76a7d9317a5bcb7"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/moe/__init__.py",
+      "source": "VeOmni/veomni/distributed/moe/__init__.py",
+      "source_sha256": "2143dafcf4eb664fe7c2629f098bf16bc3e9c6668559ec8a9c8bf37ce67c8e28"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/moe/comm.py",
+      "source": "VeOmni/veomni/distributed/moe/comm.py",
+      "source_sha256": "9d3bc25b324f236bc7e2a58805162a7a71e0c1e1674615aab9614b20a89b9ed1"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/moe/moe_layer.py",
+      "source": "VeOmni/veomni/distributed/moe/moe_layer.py",
+      "source_sha256": "09965fac9b5266ab60039b157f22cea9531f7087440e9e8feb57a1e2d0192548"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/moe/moe_utils.py",
+      "source": "VeOmni/veomni/distributed/moe/moe_utils.py",
+      "source_sha256": "b091e48ab6b8b1e4df214a9a0c51a33fc49eb6da82cde69ff4782c66b72d950b"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/sequence_parallel/__init__.py",
+      "source": "VeOmni/veomni/distributed/sequence_parallel/__init__.py",
+      "source_sha256": "1541a1816f64c33abc594e4147e1d75b384874c95785b7679b7ba8bc59c04ad8"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/sequence_parallel/async_ulysses.py",
+      "source": "VeOmni/veomni/distributed/sequence_parallel/async_ulysses.py",
+      "source_sha256": "37398458f42c6926861cdf5cbf894ed3a33b6d0ef8cde76ecde5ee6748a5e036"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/sequence_parallel/async_ulysses_dit.py",
+      "source": "VeOmni/veomni/distributed/sequence_parallel/async_ulysses_dit.py",
+      "source_sha256": "6286d973b75997d6a45d3196fd47988671b53c4b3c6924b169bc11d322de0cdc"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/sequence_parallel/comm.py",
+      "source": "VeOmni/veomni/distributed/sequence_parallel/comm.py",
+      "source_sha256": "aaee38fb444c6c4c9ae0e3f1e09e01da10808e299299e2d8be30fcf393ef1fd4"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/sequence_parallel/data.py",
+      "source": "VeOmni/veomni/distributed/sequence_parallel/data.py",
+      "source_sha256": "b85a4567a3ef2553780f63455122470ab1c7d1e668314e89b75618d3d07b9853"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/sequence_parallel/loss.py",
+      "source": "VeOmni/veomni/distributed/sequence_parallel/loss.py",
+      "source_sha256": "80f377ab1f7cbe972186c4194c162cf94f8c329225a108f6930c46f0ba459c69"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/sequence_parallel/ulysses.py",
+      "source": "VeOmni/veomni/distributed/sequence_parallel/ulysses.py",
+      "source_sha256": "98230d5219d5f327fafc436ec5d2df99c97a341676c2e964f7b8ec5470fd48e2"
+    },
+    {
+      "path": "vendor/veomni/veomni/distributed/sequence_parallel/utils.py",
+      "source": "VeOmni/veomni/distributed/sequence_parallel/utils.py",
+      "source_sha256": "17abb6e969097bc6bae35be6498d1b7edd9d4f8d78f836f35fff137606c84361"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/__init__.py",
+      "source": "VeOmni/veomni/models/__init__.py",
+      "source_sha256": "472189eed35918e4ad6510d2c98be1835dea1646d92d1f9eef8f7dc37c966851"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/_moe_fused_weight_map.py",
+      "source": "VeOmni/veomni/models/_moe_fused_weight_map.py",
+      "source_sha256": "30755e6591fbd477d3217bd3f3aadaef5ad89bd6f1776134334ecbb23c6d44ed"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/auto.py",
+      "source": "VeOmni/veomni/models/auto.py",
+      "source_sha256": "8799a7463fba24cb92e7fe77111a6a98002844877b8178da1daab722d93a5613"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/checkpoint_tensor_loading.py",
+      "source": "VeOmni/veomni/models/checkpoint_tensor_loading.py",
+      "source_sha256": "c8a8231d7b2ef84e0f9befaa80a1ab1e0b8c4a33bab9f175916d4dc9ec55fb2e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/loader.py",
+      "source": "VeOmni/veomni/models/loader.py",
+      "source_sha256": "2d3c3a8d054662c29bb9319628f9d0c7983cd0ebb59a1a2168a6663f8958f1dc"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/module_utils.py",
+      "source": "VeOmni/veomni/models/module_utils.py",
+      "source_sha256": "a0a4ecdcd8ad99fc02fa1486bd4f46736a68cd6f1381d461b9c446c1ce1b45ba"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/__init__.py",
+      "source_sha256": "e9e696e7de8170106348287d731427dc93580221ce469b574d80c7870c01540a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/__init__.py",
+      "source_sha256": "baa3d1892e3bda1de3a2601cff5fb155c43f39611b2993edb3471c6e3a7c3acd"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/types.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/types.py",
+      "source_sha256": "743288bbf0a675c671b9a3455ce3ecbac9a59b37eccc617a7515060abfff5c6f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/utils.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/utils.py",
+      "source_sha256": "d4acb090aa380165e47739ec5c9dc89d58e9ab2b20e7db06c45c1c7554ab4810"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/components/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/components/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/components/patchifiers.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/components/patchifiers.py",
+      "source_sha256": "8762d8f93b9fd5b027fdd9926d6ba3eb603efa8c54998726a9e494aa7f4baf80"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/components/protocols.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/components/protocols.py",
+      "source_sha256": "376479cb1e00104413e38c4f1aaa699647ed98d7e299972b262e184527936045"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/guidance/perturbations.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/guidance/perturbations.py",
+      "source_sha256": "a78a5b105e8fbbf4bcd793572997f70d134adae55745f3ef1db4e0763168a820"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/model_protocol.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/model_protocol.py",
+      "source_sha256": "890403cf0577d81ccfb3f721a7d707f4be530f8075aa063766745c3142c405c7"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/common/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/common/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/common/normalization.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/common/normalization.py",
+      "source_sha256": "77d0a6d31eeb6ab28fd2edbd2f8fac5dd67d6afe1fbc4a5cb605edc70691d181"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/__init__.py",
+      "source_sha256": "7b0b4e19d7245600a3b35139ed747946468798cd59b536d62d3f31c3580da286"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/adaln.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/adaln.py",
+      "source_sha256": "36f4d18a1ad50cdb7407db021d06fbc87d26f5ab4b07d3a3587025f86ebfc86b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/attention.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/attention.py",
+      "source_sha256": "1357be3b28b224adb0c444abb7661e7759c1d7babce47375a8469c3bcc86e07a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/feed_forward.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/feed_forward.py",
+      "source_sha256": "18cf28d487186ff6a7fc85baf57c4ecdc9ae69322c5355d5153bf631c080bc2e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/gelu_approx.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/gelu_approx.py",
+      "source_sha256": "c6ab3f14942f3377c303cf2967632f849e486f473b6b3404139bf3f6fe0daf8e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/modality.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/modality.py",
+      "source_sha256": "b996c033daf892362bcef62b30e93185284888a0b1186daec75fabd0bd17b96b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/model.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/model.py",
+      "source_sha256": "2e5e8e46ac8ab7d02e19c1778b75b28bf17ba256c3f1fa8117be04bb41d24bbc"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/model_configurator.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/model_configurator.py",
+      "source_sha256": "27769a3a25cf48e1650e9ca63ba10de535ff2d73166455a52cf7ac9bb62df1b3"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/ops.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/ops.py",
+      "source_sha256": "36b3d5f017b4608f50ec44033f062e6a4662435864af28a0a45983fab39ebd1f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/rope.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/rope.py",
+      "source_sha256": "34f689d9b43af65a71cb68eab5d55c7740e5ec2983ace02d8d8b758d1fda83b2"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/text_projection.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/text_projection.py",
+      "source_sha256": "cca90768fe4dd45aedddd3acf9fea7ef76465e1c91836ae81f53b8449c8d8b94"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/timestep_embedding.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/timestep_embedding.py",
+      "source_sha256": "8d0a1272f9a847ef53fbd4e5b4048917dcfa544ddf2d2eeef97f12c80ea9027e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/transformer.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/transformer.py",
+      "source_sha256": "913364878c86ccd459ddb7d2c0febdea3018dad26a5be742a12ad2d21dca2d92"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/transformer_args.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/transformer/transformer_args.py",
+      "source_sha256": "713ef103bcadd88f73ed6612d88e3c14f4924abf4bc1b0dc6db7e71e5b8911dd"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/__init__.py",
+      "source_sha256": "dd5b324b34145e3237fb44ad14f316687a70508553e684a5dcc15ff4e3671bdc"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/convolution.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/convolution.py",
+      "source_sha256": "66d5bca10dd6520b6dc9eb0f98ad21fdf105cac43704b53a6b0adb123b76c0e0"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/enums.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/enums.py",
+      "source_sha256": "9e9f9fc83f0f76ab1022576a52c65b5ba8dc99f5ad872e7de372333479d3bedd"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/model_configurator.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/model_configurator.py",
+      "source_sha256": "e4e44d422fc0588d665b1ac90f6d77dec2eafa7ad9b032f74283a09641aff964"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/normalization.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/normalization.py",
+      "source_sha256": "4deef5e6fb6ce39f5f200e1c4ad8c328263cebbdc3174ef9a4e53a7edd274376"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/ops.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/ops.py",
+      "source_sha256": "3f1b06f16769dde0eeae53bbbcd648030d1323b1d4a0787b8a9ede5168a9b753"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/resnet.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/resnet.py",
+      "source_sha256": "78022a665b1910a6f56ee9d955782ff459f3681d1ac249a348ac0928b0a23ad3"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/sampling.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/sampling.py",
+      "source_sha256": "ea2d0087f21b3c41cc493d8f140bbf0fe3b64c7eadf8cbc0243dc4eeca17de20"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/tiling.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/tiling.py",
+      "source_sha256": "60051e10407846394e714e0216a76e5f27ab87ba5d653a3cfb4850ad5c49dd70"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/video_vae.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/model/video_vae/video_vae.py",
+      "source_sha256": "4741fb81532b9a1794b69e68439211bde2aa92f5de79a80251b4c0d13b3f71e1"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/__init__.py",
+      "source_sha256": "c2d22b6df4c2298cdd872ded0636c4c710e7b52a638eac7df4bee330c085cc16"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/__init__.py",
+      "source_sha256": "c3abe111d381ab682e1e703ca4e883956be2d0f9621e9aafcc4dce9436e484f9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/config.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/config.py",
+      "source_sha256": "872886f10c0314ad7872c16b9c1a5df048589fa28b8937b5e32e2c1376963fef"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/embeddings_connector.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/embeddings_connector.py",
+      "source_sha256": "170e340f385761ad5d9be966d9e04170f29c35fd634f7109fc54d2e00719bbd7"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/embeddings_processor.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/embeddings_processor.py",
+      "source_sha256": "0ac40f6db6f2af38fdb535081d2782a9d7f36b3601fbcc4417e9db3e4d9d1088"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/feature_extractor.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/feature_extractor.py",
+      "source_sha256": "c649c7a7a1dbac4bf814d7b0631f6b6702e07755ee4f7dcc84ae484b88953b93"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/tokenizer.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/tokenizer.py",
+      "source_sha256": "5c840f06524b4bc11275e6f7083cd95eff5b35007286dcd3be174457d9a6846a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/encoders/base_encoder.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/encoders/base_encoder.py",
+      "source_sha256": "82ebcbfb019ee89eb9527a46772567c6a82208b6337e77a7fa999997e40a110e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/encoders/encoder_configurator.py",
+      "source": "VeOmni/veomni/models/diffusers/ltx2_3/ltx_core/text_encoders/gemma/encoders/encoder_configurator.py",
+      "source_sha256": "915c84ed2ad137cb719d673d35b9c0bce91e4f53cb48ae6afdcb81045bf47ef7"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/qwen_image/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/qwen_image/__init__.py",
+      "source_sha256": "6d55b0413a40e4e8707b4b652a1b8a1bc6a7f88531ded6ffb1c0d1e85f7165ca"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/qwen_image/qwen_image_condition/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/qwen_image/qwen_image_condition/__init__.py",
+      "source_sha256": "635cb7af7ac39e4034671d06f76f5c09e8110c587ca8e028b2906763d0e06173"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/qwen_image/qwen_image_condition/configuration_qwen_image_condition.py",
+      "source": "VeOmni/veomni/models/diffusers/qwen_image/qwen_image_condition/configuration_qwen_image_condition.py",
+      "source_sha256": "3a044236b0a67395fe52bb2c660cabab99b25d4d8cae27a475fad8777ef4177a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/qwen_image/qwen_image_condition/modeling_qwen_image_condition.py",
+      "source": "VeOmni/veomni/models/diffusers/qwen_image/qwen_image_condition/modeling_qwen_image_condition.py",
+      "source_sha256": "a88424b95adc87b06fc99a399073eb16f4342095932510a72fe4c8c89a37ee22"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/qwen_image/qwen_image_transformer/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/qwen_image/qwen_image_transformer/__init__.py",
+      "source_sha256": "81b6cbfaf708903b10967b4f0faa8512ea663279b5c7335a4d1529c67e9590c5"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/qwen_image/qwen_image_transformer/configuration_qwen_image_transformer.py",
+      "source": "VeOmni/veomni/models/diffusers/qwen_image/qwen_image_transformer/configuration_qwen_image_transformer.py",
+      "source_sha256": "83701cc82ba5463a85a1d6a3c5ccd06d2bd47e05fe4272197519e80482b646bb"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/qwen_image/qwen_image_transformer/modeling_qwen_image_transformer.py",
+      "source": "VeOmni/veomni/models/diffusers/qwen_image/qwen_image_transformer/modeling_qwen_image_transformer.py",
+      "source_sha256": "9f92ed82200b8b2b273e5bceb8572b38b62ef6373bf2932b09b15b773ff3fab9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/wan_t2v/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/wan_t2v/__init__.py",
+      "source_sha256": "ea67d604c381874d23bfb94398a78da3517feb6c1735159fb5398c50b3396a7f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/wan_t2v/wan_condition/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/wan_t2v/wan_condition/__init__.py",
+      "source_sha256": "f54311c8b1b992c495b26e1911d405d5dfc582ce3da1c87007cccc16e71b2046"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/wan_t2v/wan_condition/configuration_wan_condition.py",
+      "source": "VeOmni/veomni/models/diffusers/wan_t2v/wan_condition/configuration_wan_condition.py",
+      "source_sha256": "073589b3a0fb72a6b5c113ef3750df98c7da5aa82a0ed35139c01a605ba94bca"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/wan_t2v/wan_condition/modeling_wan_condition.py",
+      "source": "VeOmni/veomni/models/diffusers/wan_t2v/wan_condition/modeling_wan_condition.py",
+      "source_sha256": "feae612f20301acbc7973b816988abd80a87b1a4152ec0262de3fbaec848c7f3"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/wan_t2v/wan_transformer/__init__.py",
+      "source": "VeOmni/veomni/models/diffusers/wan_t2v/wan_transformer/__init__.py",
+      "source_sha256": "09d8d62292b9246969a12aeab24bd65949c1959cb51cfbd9b851a2bf429e5c32"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/wan_t2v/wan_transformer/configuration_wan_transformer.py",
+      "source": "VeOmni/veomni/models/diffusers/wan_t2v/wan_transformer/configuration_wan_transformer.py",
+      "source_sha256": "cf5a6c66dba2dce5e40dd0d193db561c3c201fc9d502064a22a060d9e0eae74e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/diffusers/wan_t2v/wan_transformer/modeling_wan_transformer.py",
+      "source": "VeOmni/veomni/models/diffusers/wan_t2v/wan_transformer/modeling_wan_transformer.py",
+      "source_sha256": "c4aa99448d4d1d8df6be8a1e5341d93baa8302cd601a7b31b9c69d75b164e077"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/__init__.py",
+      "source_sha256": "0ea25832ba0e1b2e36195968065f04842ecd74146b3bbe0765fd2323e54ce8df"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/auto.py",
+      "source": "VeOmni/veomni/models/seed_omni/auto.py",
+      "source_sha256": "fe0c33bf32d9a94508c5ddcf7eaf9b4c5ea80cf581a9dfed1c243a09bfd607a6"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/configuration_seed_omni.py",
+      "source": "VeOmni/veomni/models/seed_omni/configuration_seed_omni.py",
+      "source_sha256": "864005f1f7a5379a4f43ea1642b5af8dcb66a380c15c3ce56616a98c1e12299f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/modeling_seed_omni.py",
+      "source": "VeOmni/veomni/models/seed_omni/modeling_seed_omni.py",
+      "source_sha256": "eaacf6e0dbc2752670615f709e565feccdbacb032c06b94ff01f897efe366da8"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/omni_utils.py",
+      "source": "VeOmni/veomni/models/seed_omni/omni_utils.py",
+      "source_sha256": "0c6bd31d77f48f9eff9d964dbc1f97acd199ec0c3cb236f69757d4b78df68004"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/processing_seed_omni.py",
+      "source": "VeOmni/veomni/models/seed_omni/processing_seed_omni.py",
+      "source_sha256": "b83bd45ea6e96da9e2a80f283211e1951d3a89432c192c5c2fcc337f1a47ca5e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/projector.py",
+      "source": "VeOmni/veomni/models/seed_omni/projector.py",
+      "source_sha256": "f2c67cb2324ca5e983f065b61d1a0c8f16cb8d687738e0f4b2bbab8352050391"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/__init__.py",
+      "source_sha256": "bb83b59c223e96ed2b15cb6228b560ac58a4c88d95ea78e94352c046cf352431"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/base.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/base.py",
+      "source_sha256": "865ce65170868dea8b6260d61fc9dde03c302e7ed15fed677503960f8c66f137"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/cosmos/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/cosmos/__init__.py",
+      "source_sha256": "f2d09107431b8efbb20304f4575f61f87cf65141928f77b579a420cb574902f5"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/cosmos/configuration_cosmos.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/cosmos/configuration_cosmos.py",
+      "source_sha256": "2b3ec57336a41ce3b802b238cd65d3d3da7e189112ab4e539a0476a428977e0b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/cosmos/modeling_cosmos.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/cosmos/modeling_cosmos.py",
+      "source_sha256": "d2d679d2a7e3ef24c1d14858e802195f22b17f38e9820433d649f657b492aa37"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/cosmos/processing_cosmos.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/cosmos/processing_cosmos.py",
+      "source_sha256": "ad2c3e5506b5dc74ba63f48e410ef18a1ac27d33a5fe2da1e03ae6d52449bef1"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/instruct_pix2pix/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/instruct_pix2pix/__init__.py",
+      "source_sha256": "9aa53906235cda5ef16beb24695d26f4818feb1de77bf50cbc53ed96ab49947b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/instruct_pix2pix/configuration_instruct_pix2pix.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/instruct_pix2pix/configuration_instruct_pix2pix.py",
+      "source_sha256": "bad34ff4f736cc237f9f13f6b9956e783fe836937ebfee68be4e3cf7ada2ce8c"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/instruct_pix2pix/modeling_instruct_pix2pix.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/instruct_pix2pix/modeling_instruct_pix2pix.py",
+      "source_sha256": "9c74ad08a088fd579549e9cac7f693dade499921f20d079774d1afbebf8bf152"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/janusvq16/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/janusvq16/__init__.py",
+      "source_sha256": "f936554d9daf1e85d9e66d851c62a704c26fbbf3cf36b959103512dd6a076e2b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/janusvq16/configuration_janusvq16.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/janusvq16/configuration_janusvq16.py",
+      "source_sha256": "61bd8f5e70251812178dfdf1947336f22b367c4d4f693aba1ecd7540c47db24e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/janusvq16/modeling_janusvq16.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/janusvq16/modeling_janusvq16.py",
+      "source_sha256": "c7bf0c9b1f150badbb46c3fd3d48865b7707ae291b97fadd34c6a0378df31af9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/janusvq16/processing_janusvq16.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/janusvq16/processing_janusvq16.py",
+      "source_sha256": "23d88e52636bc7da87f63707f7b91644b6f433d163020f397797b6b739687fbe"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/movqgan/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/movqgan/__init__.py",
+      "source_sha256": "79e04ad365dbb30ad95c83d6231956454db83206497bff56a9866773b82a572f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/movqgan/configuration_movqgan.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/movqgan/configuration_movqgan.py",
+      "source_sha256": "746789634da8221a792cc742b3341c34817bd22f12bbee8d7b6b5819c7bffe50"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/movqgan/modeling_movqgan.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/movqgan/modeling_movqgan.py",
+      "source_sha256": "a74ced47631c1d90fef53423475b9025dd6b1a831b7171ba8568e55041fedd9d"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/movqgan/processing_movqgan.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/movqgan/processing_movqgan.py",
+      "source_sha256": "382738d8239ff967beea24e1cc028e137f6c2727b336c6f5d3c473538ddfebf4"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/ultra_edit/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/ultra_edit/__init__.py",
+      "source_sha256": "adc44c73a2fa7d5688d945383308f1329a2f119eee5df5eb76519bca62019677"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/ultra_edit/configuration_ultra_edit.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/ultra_edit/configuration_ultra_edit.py",
+      "source_sha256": "895b8f600c3ba7bca7d188ca32cccc648fde396679bb1fa79910a65f34784d90"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/ultra_edit/modeling_ultra_edit.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/ultra_edit/modeling_ultra_edit.py",
+      "source_sha256": "6e06a5d02c4784f32801d7555739d8400389a88a363759acbf260db00a836516"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/decoder/ultra_edit/processing_ultra_edit.py",
+      "source": "VeOmni/veomni/models/seed_omni/decoder/ultra_edit/processing_ultra_edit.py",
+      "source_sha256": "0ed9244083491713f8519ca6c755fc520a5e874b263634657506cb5c14b991fd"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/__init__.py",
+      "source_sha256": "23b52dadb8a2c005e964eb54a94b24cacc67633a14eff11da9554fd04403bceb"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/base.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/base.py",
+      "source_sha256": "2b8927733211b7fab2affb5799f3af402f89fa0094a1e6c62644bef8cac52e31"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/janus_siglip/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/janus_siglip/__init__.py",
+      "source_sha256": "f442db4acc2ebd354f89e50c32dfaa393e0bb905610520f6761288e151f800ea"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/janus_siglip/configuration_janus_siglip.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/janus_siglip/configuration_janus_siglip.py",
+      "source_sha256": "c837c47b77102c0c0d384a44a3e65a189d90fd80f084ba130452a06d46189e4d"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/janus_siglip/modeling_janus_siglip.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/janus_siglip/modeling_janus_siglip.py",
+      "source_sha256": "4ac45d8348e41447939440a11a76a97370dd298e7da06dd3dbd6d3ee33deb393"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/janus_siglip/processing_janus_siglip.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/janus_siglip/processing_janus_siglip.py",
+      "source_sha256": "b778cd3cdfa2ce0356c0f24faa4d9dcc5fda4449ffa2db41b963c99836f721db"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_omni_audio_model/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_omni_audio_model/__init__.py",
+      "source_sha256": "300497f8f46c6c3878b5a3002df9f971197d6b0723c12b194600de344c553120"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_omni_audio_model/configuration_qwen2_5_omni_audio_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_omni_audio_model/configuration_qwen2_5_omni_audio_model.py",
+      "source_sha256": "57ed68578aefaf04b7d27a09f628f8dbbbb85149427543a43c298b416b3ef9f3"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_omni_audio_model/modeling_qwen2_5_omni_audio_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_omni_audio_model/modeling_qwen2_5_omni_audio_model.py",
+      "source_sha256": "6d54ed49b3545a1e1e028a58e91dce03207d1d29f236964542c15e4bcdfd57e4"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_omni_audio_model/processing_qwen2_5_omni_audio_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_omni_audio_model/processing_qwen2_5_omni_audio_model.py",
+      "source_sha256": "8527841e81025b766a34f9ef1ee5ae22bfb9732a1ca3e6297945807c61220008"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_omni_vision_model/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_omni_vision_model/__init__.py",
+      "source_sha256": "ef4d6ac664bf9dee92e02d1b10cdca76187cc5cc48ebad811b9be825d3ac1887"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_omni_vision_model/configuration_qwen2_5_omni_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_omni_vision_model/configuration_qwen2_5_omni_vision_model.py",
+      "source_sha256": "ccc6f53882e8bb09a34420cbda658617f71ea7c71bedf61e2a5baae3ef1d035e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_omni_vision_model/modeling_qwen2_5_omni_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_omni_vision_model/modeling_qwen2_5_omni_vision_model.py",
+      "source_sha256": "6101bf6305e8723dd095435ec9b38a33a16b5e9b34077311941c218f51188a3b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_omni_vision_model/processing_qwen2_5_omni_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_omni_vision_model/processing_qwen2_5_omni_vision_model.py",
+      "source_sha256": "a10834086304c5f00cf2109d72be0e15bc31b046870b099bcd86947e9b732088"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_vl_vision_model/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_vl_vision_model/__init__.py",
+      "source_sha256": "b26fffcb557b0c5401cf41ed21930cf5cb59cd525208a43f8cd9314d3fd5a3b2"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_vl_vision_model/configuration_qwen2_5_vl_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_vl_vision_model/configuration_qwen2_5_vl_vision_model.py",
+      "source_sha256": "538e5d0ceefa8aa2c7245ef28f18bfcf8c5fe0adb1876292439fa1f93ee73664"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_vl_vision_model/modeling_qwen2_5_vl_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_vl_vision_model/modeling_qwen2_5_vl_vision_model.py",
+      "source_sha256": "f41db865a82aa834a3afbdfc39f538cab3af755ba76b05ed97cabe9b0cecd879"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_5_vl_vision_model/processing_qwen2_5_vl_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_5_vl_vision_model/processing_qwen2_5_vl_vision_model.py",
+      "source_sha256": "b04842956e40131b958125f6fec3c0f92a573c63ddd366969581b76470266aba"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_vl_vision_model/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_vl_vision_model/__init__.py",
+      "source_sha256": "aafe421b0b9e72f2816984c8c0145a146b14797257c72312c717cc3497d3c7b4"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_vl_vision_model/configuration_qwen2_vl_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_vl_vision_model/configuration_qwen2_vl_vision_model.py",
+      "source_sha256": "e5d011628c7c7fdecb25dd3b28bcdcf161f6b5cb320ac2124d3fcb4dbc1f06d8"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_vl_vision_model/modeling_qwen2_vl_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_vl_vision_model/modeling_qwen2_vl_vision_model.py",
+      "source_sha256": "3d039e6addd5a6f00a0a16364b2e2688b4abd7f49743e6719a8dc7720002d391"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/encoder/qwen2_vl_vision_model/processing_qwen2_vl_vision_model.py",
+      "source": "VeOmni/veomni/models/seed_omni/encoder/qwen2_vl_vision_model/processing_qwen2_vl_vision_model.py",
+      "source_sha256": "e9aee9f44af1b1298107ffe56c060b863f5fe9066fff90fa0627e3bf67fe6e2e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/__init__.py",
+      "source_sha256": "022c761249568e441d16f99b445f56f8f72eedbede52b234f09f555e5fdd221b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/base.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/base.py",
+      "source_sha256": "256156c805ca04ce563bc9f0a480dff2c85593c233bf764278c156e48bb33ff0"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/janus_foundation/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/janus_foundation/__init__.py",
+      "source_sha256": "f6ef6bda73d6a8d6deea067b935524a4a54f46e7d9f50da44a4cf55d47b7d55f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/janus_foundation/configuration_janus_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/janus_foundation/configuration_janus_foundation.py",
+      "source_sha256": "1652314b24cdfc9c9e42e8a933fc3357f5d4ee58672b3a75e60c30c2dac15b17"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/janus_foundation/modeling_janus_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/janus_foundation/modeling_janus_foundation.py",
+      "source_sha256": "0e1dd67609aa04dee54a3536280a0d1ed85f7b04179642920de1c2b5f9a1189a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/llama_foundation/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/llama_foundation/__init__.py",
+      "source_sha256": "e0d720f3edfafa5a48cfad8b77edc5360a542347670377ee1c756cec42db7c61"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/llama_foundation/configuration_llama_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/llama_foundation/configuration_llama_foundation.py",
+      "source_sha256": "1f2587c42bc6df0e89a7e5147db596d86a4e7a1ebf2a31480dbe7c02a6069386"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/llama_foundation/modeling_llama_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/llama_foundation/modeling_llama_foundation.py",
+      "source_sha256": "a79f9d3b01571f01c574c9d9656dcb3add929a7a865572913cc57b087f09f8c9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_5_omni_foundation/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_5_omni_foundation/__init__.py",
+      "source_sha256": "92fd0acbbdbf7acbe4c5009250948ec4231363e38d98f3b2a82561e5c819a772"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_5_omni_foundation/configuration_qwen2_5_omni_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_5_omni_foundation/configuration_qwen2_5_omni_foundation.py",
+      "source_sha256": "a0cdfa7140087fba5afe06c7206260dfcee57226c443f42db4b4d81149a336e8"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_5_omni_foundation/modeling_qwen2_5_omni_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_5_omni_foundation/modeling_qwen2_5_omni_foundation.py",
+      "source_sha256": "ecb63e0e56d02c141be8574fa48d72f5f7692535aa675ecbb39fada54dedb430"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_5_vl_foundation/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_5_vl_foundation/__init__.py",
+      "source_sha256": "1267ec0795ece4e72690856e84e9ad12c133de96400da3aa1695d80ccdd5f937"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_5_vl_foundation/configuration_qwen2_5_vl_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_5_vl_foundation/configuration_qwen2_5_vl_foundation.py",
+      "source_sha256": "132fb57356c9c022b2147b2db8b0158b8b171f21b138e5462ad0f0b9fb232067"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_5_vl_foundation/modeling_qwen2_5_vl_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_5_vl_foundation/modeling_qwen2_5_vl_foundation.py",
+      "source_sha256": "d4edf55efa6daddb68aa6d5ee6ec9d47f0df7bb82da1ee189eb0a0ed1fce6c1f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_vl_foundation/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_vl_foundation/__init__.py",
+      "source_sha256": "ffcca2a4dc99d672cb9043b27c8c0eecb7d59fed47b838ada38c6a2711e4e5e4"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_vl_foundation/configuration_qwen2_vl_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_vl_foundation/configuration_qwen2_vl_foundation.py",
+      "source_sha256": "32f93dd75929b732a161519ade8fae71413055860a1c2b27c6a54c3d1d5cb48e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen2_vl_foundation/modeling_qwen2_vl_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen2_vl_foundation/modeling_qwen2_vl_foundation.py",
+      "source_sha256": "9075926a71061925717dda41bafcb0713d6414364d38dd584433456459f7b9f1"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen3_moe_foundation/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen3_moe_foundation/__init__.py",
+      "source_sha256": "a9d14deeffecfa5dfe94ced31943d75253824a765a5c491b29120f2d260c5806"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen3_moe_foundation/configuration_qwen3_moe_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen3_moe_foundation/configuration_qwen3_moe_foundation.py",
+      "source_sha256": "527448384e25151404bb964a34e7ea3d6fdc51cb8d0d801fe07c6b1f95176477"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/qwen3_moe_foundation/modeling_qwen3_moe_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/qwen3_moe_foundation/modeling_qwen3_moe_foundation.py",
+      "source_sha256": "2522d3a5ef4f7ce4c1e37ea18a22a42b89e8a99643374bf7d68c868091d3b1ee"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/seed_oss_foundation/__init__.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/seed_oss_foundation/__init__.py",
+      "source_sha256": "73ba6b48facde6dcece77fdfe901831462e10c42672b5f9de8179d5a4c797546"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/seed_oss_foundation/configuration_seed_oss_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/seed_oss_foundation/configuration_seed_oss_foundation.py",
+      "source_sha256": "b3702dfd673340ee9efdc64e7deb7f765b52bad3149925166d8242eadff9c90d"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/seed_omni/foundation/seed_oss_foundation/modeling_seed_oss_foundation.py",
+      "source": "VeOmni/veomni/models/seed_omni/foundation/seed_oss_foundation/modeling_seed_oss_foundation.py",
+      "source_sha256": "21a7ed70bff5338bf0935eedf09dd4a165166de594dd22bc4ca7f9b23985abd6"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/__init__.py",
+      "source_sha256": "c74da8ecc607b7290293445c4e00cb7d67a034fe1ef67476bf0809f2a1ff9739"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/attention_utils.py",
+      "source": "VeOmni/veomni/models/transformers/attention_utils.py",
+      "source_sha256": "ebd7cb5d6f4a562e4e2997765af159d9ba754d765545fc95c729c5beb7f3859b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v3/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v3/__init__.py",
+      "source_sha256": "277929246c37b6f25f2d9f69b208babef52602a37f411ca4e08747de1abcfde0"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v3/checkpoint_tensor_converter.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v3/checkpoint_tensor_converter.py",
+      "source_sha256": "6edcc3d999d558be1589a18809723f1a03c544086515991c9753182f6a1f5f4b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v3/deepseek_v3_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v3/deepseek_v3_gpu_patch_gen_config.py",
+      "source_sha256": "da9f02c9b6f79e16fc7e4ed747d3746bfc6e16f98f913b7780b4ca5b29be2d88"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v3/deepseek_v3_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v3/deepseek_v3_npu_patch_gen_config.py",
+      "source_sha256": "c759561b61bdd2ee03fb48c8964ef2fc8d942e075217889c38569ae893c0f655"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v3/device_patch.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v3/device_patch.py",
+      "source_sha256": "a826ba9a37b7d87af3cea610eaa9120404c6cfc9e1f301e8856177265a5fb059"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v3/parallel_plan.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v3/parallel_plan.py",
+      "source_sha256": "deb7ce3c66b95a2149d7a08745e15e571a291895fa5d42da52a664b8944b0d87"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v3/generated/patched_modeling_deepseek_v3_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v3/generated/patched_modeling_deepseek_v3_gpu.py",
+      "source_sha256": "a8af5bbe5c9acd1cf9317aa12bdbec326b9ce2b3e248e7226c0284bf238933ef"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v3/generated/patched_modeling_deepseek_v3_npu.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v3/generated/patched_modeling_deepseek_v3_npu.py",
+      "source_sha256": "34ebee505dd3514e23275705f832640f77fc0b151ed234f464d47572ac9c09be"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v4/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v4/__init__.py",
+      "source_sha256": "7d3979ede887ad92f3626f1a24b2e6710edf5dfd3cbb5496e54bcc2ee1cdb215"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v4/checkpoint_tensor_converter.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v4/checkpoint_tensor_converter.py",
+      "source_sha256": "7e29f78eecde2270ecb93a13bd81a0723312ea83dcd3fb5e5ee049aca0844ef7"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v4/deepseek_v4_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v4/deepseek_v4_gpu_patch_gen_config.py",
+      "source_sha256": "38780f533ec34eea69b82f165dbeb9c589e3c42da390eeffffbc01df150bec22"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v4/parallel_plan.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v4/parallel_plan.py",
+      "source_sha256": "fd51596f7039ef1c878dc0e249c5226ca91f85f37556de1667a8f28f8c101e55"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v4/generated/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v4/generated/__init__.py",
+      "source_sha256": "896c5402cab1226ba14c66a285b79ddbdda832052e4eb7452dbe6a5c43fe621b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/deepseek_v4/generated/patched_modeling_deepseek_v4_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/deepseek_v4/generated/patched_modeling_deepseek_v4_gpu.py",
+      "source_sha256": "e915ba9c6888d5176917ef2d62fe4051cd85688d72c5830ead7e7aeb28addaac"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/flux/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/flux/__init__.py",
+      "source_sha256": "d1959c52888f05d3928129334760b568b23ba9bcb1f4b17facaa7660bd155fb6"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/flux/config_flux.py",
+      "source": "VeOmni/veomni/models/transformers/flux/config_flux.py",
+      "source_sha256": "c1af6031dbe308ab78282c8f6dd3fc6d1e8ea64140bf4db5a96b50b9bea0d1e3"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/flux/encode_flux.py",
+      "source": "VeOmni/veomni/models/transformers/flux/encode_flux.py",
+      "source_sha256": "46909d3c7c5f60adf99bbf0db9339455f27359be0b203bf3a1362376ccb8585e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/flux/modeling_flux.py",
+      "source": "VeOmni/veomni/models/transformers/flux/modeling_flux.py",
+      "source_sha256": "e16a96839be10d785d16b4a9b55aabf578d00100b2db04b6c559715c5815c50a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/flux/utils_flux.py",
+      "source": "VeOmni/veomni/models/transformers/flux/utils_flux.py",
+      "source_sha256": "ad2733d47998de5ea48b04025ccd6461ce56dea56d5313c63eb0a13091343969"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/glm_moe_dsa/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/glm_moe_dsa/__init__.py",
+      "source_sha256": "8f7e41c6c0873a8ea28ea1aeb64a45a066efe4e172a1dfc1950096ce9d1766c5"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/glm_moe_dsa/glm_moe_dsa_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/glm_moe_dsa/glm_moe_dsa_gpu_patch_gen_config.py",
+      "source_sha256": "fc9327fec0768dbc6048dde716d4eda3872c3deab569a252c2892194df860fb4"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/glm_moe_dsa/glm_moe_dsa_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/glm_moe_dsa/glm_moe_dsa_npu_patch_gen_config.py",
+      "source_sha256": "27dcba349becf1bd284c9a01ac7431b849186ec721c6ade04afef59832c0986e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/glm_moe_dsa/generated/patched_modeling_glm_moe_dsa_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/glm_moe_dsa/generated/patched_modeling_glm_moe_dsa_gpu.py",
+      "source_sha256": "7c6cf45817ef753bf6ef9fa22f9c329fd5a8fa1916230ca6113ee3753bc1168b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/glm_moe_dsa/generated/patched_modeling_glm_moe_dsa_npu.py",
+      "source": "VeOmni/veomni/models/transformers/glm_moe_dsa/generated/patched_modeling_glm_moe_dsa_npu.py",
+      "source_sha256": "fc7e3542979b96c90cb390f325904f7e0e7183b96589f919e529da25e0500392"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/gpt_oss/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/gpt_oss/__init__.py",
+      "source_sha256": "1546a02872364259e3b4917914860ab0450583b5c16fecd7b32aaf7665442b14"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/gpt_oss/gpt_oss_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/gpt_oss/gpt_oss_gpu_patch_gen_config.py",
+      "source_sha256": "cd2920e39026f8edad197afc299e557e1837e0b5863508791ae2d5f20e806578"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/gpt_oss/parallel_plan.py",
+      "source": "VeOmni/veomni/models/transformers/gpt_oss/parallel_plan.py",
+      "source_sha256": "d9f59d6c049bb7ce5fe23f91a2e39cb3dd6c87dfa63bfb8b99d5446ffb97d2a8"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/gpt_oss/generated/patched_modeling_gpt_oss_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/gpt_oss/generated/patched_modeling_gpt_oss_gpu.py",
+      "source_sha256": "3c04b9cb81822e4fdcc776683a9c68b4f24047fbed7356ca341dcfaec8a7c52c"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/janus/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/janus/__init__.py",
+      "source_sha256": "6f9dfc5d8f7b8fe65a53eda4e0a01dcde88f9ba2f6bba0041ed71c6aed784fa9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/janus/configuration_janus.py",
+      "source": "VeOmni/veomni/models/transformers/janus/configuration_janus.py",
+      "source_sha256": "8f1356ff7e2b5e954d27414402b38c59c997ba039ed59098f7230ec8485911e8"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/janus/image_processing_janus.py",
+      "source": "VeOmni/veomni/models/transformers/janus/image_processing_janus.py",
+      "source_sha256": "2869fea1da2070f26b7984a4986b19f49fb9ea0b3dd76bae655e4815331da4b1"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/janus/modeling_janus.py",
+      "source": "VeOmni/veomni/models/transformers/janus/modeling_janus.py",
+      "source_sha256": "6ad4317b3c8f707f5cd1fd02f835a35862672a06168bb4334e4b9a899f7c31c9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/janus/processing_janus.py",
+      "source": "VeOmni/veomni/models/transformers/janus/processing_janus.py",
+      "source_sha256": "87c9b708d0785f4394ba84834b452a5be7c05a1f833e7e0cd32017da0f0894f0"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/llama/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/llama/__init__.py",
+      "source_sha256": "85426ff69138c6b1be1cd912d90b1e5166cd21990445c7f471fb41d7ee026908"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/llama/llama_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/llama/llama_gpu_patch_gen_config.py",
+      "source_sha256": "7faf87fe7acca5fa8cad8afa3399b0c2dcba644ac1cae54976635e3a128f15ec"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/llama/generated/patched_modeling_llama_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/llama/generated/patched_modeling_llama_gpu.py",
+      "source_sha256": "e87a9557156cb8d4990564d24859915f5421a0f3d4c159002b1f245c8d768431"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/movqgan/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/movqgan/__init__.py",
+      "source_sha256": "97e9c8218b875df0c05128dcda2a329d4a6c8fb5b1357fe1c5cee5bffec8378b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/movqgan/configuration_movqgan.py",
+      "source": "VeOmni/veomni/models/transformers/movqgan/configuration_movqgan.py",
+      "source_sha256": "5a5e5ebc6748d1577e8214639d4f1901998805b492a03def9bca12455452aae4"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/movqgan/modeling_movqgan.py",
+      "source": "VeOmni/veomni/models/transformers/movqgan/modeling_movqgan.py",
+      "source_sha256": "3a56ea7eef5b40a0a0425dbb55c3272426506ee961f7a7b50b403b3a1a1c7b00"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/movqgan/processing_movqgan.py",
+      "source": "VeOmni/veomni/models/transformers/movqgan/processing_movqgan.py",
+      "source_sha256": "fda5d8c5c97e9a5b431c7f6f028ad4fd3921984d4d0d063bc6e3da24b55c3dd1"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2/__init__.py",
+      "source_sha256": "765de3597c54b15331fffad6ee06528520f7d86e5f8d10985f95aa7d26385c4c"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2/qwen2_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2/qwen2_gpu_patch_gen_config.py",
+      "source_sha256": "5f49b3ac0eccdd5f57083f49f4d96550f568cde73ec2c453fbbd67e12d007fe9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2/generated/patched_modeling_qwen2_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2/generated/patched_modeling_qwen2_gpu.py",
+      "source_sha256": "d03d017ee276ec285901584c1a5ded942743fd46608d1b68c6b1a0a32efc655a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_5_omni/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_5_omni/__init__.py",
+      "source_sha256": "2adfe88e2028ded7447deaf5ddefde39618540d59e82f02c376ec8c556f7abe9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_5_omni/configuration_qwen2_5_omni.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_5_omni/configuration_qwen2_5_omni.py",
+      "source_sha256": "5b9071e51b27ff79436f2cac7d0ccb938dd308ec4b87f55e41b09a92b7eeed39"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_5_omni/processing_qwen2_5_omni.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_5_omni/processing_qwen2_5_omni.py",
+      "source_sha256": "56f5ec68fab35c39821402dd41c6d5aa69c52ab765747bcdf4dc797b6f40ffd6"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_5_omni/qwen2_5_omni_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_5_omni/qwen2_5_omni_gpu_patch_gen_config.py",
+      "source_sha256": "fb0d14b437173c77d938a1d8e36c44fdc8c697b3d7bb20286704f5c28f160f04"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_5_omni/generated/patched_modeling_qwen2_5_omni_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_5_omni/generated/patched_modeling_qwen2_5_omni_gpu.py",
+      "source_sha256": "2a80f38a37bff7d1a93d2beaf86340801a3d90843a4fba4b41877ce9e00f583a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_5vl/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_5vl/__init__.py",
+      "source_sha256": "d1b427cd38e3749198714d912ffb31ca3fd5db3a61bffa4ed08071cbfdcdb62d"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_5vl/qwen2_5_vl_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_5vl/qwen2_5_vl_gpu_patch_gen_config.py",
+      "source_sha256": "b7fb31beab41fab7db2ab46c4204cd1bf6ed1d148ea50c8f87883be0844906d6"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_5vl/generated/patched_modeling_qwen2_5_vl_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_5vl/generated/patched_modeling_qwen2_5_vl_gpu.py",
+      "source_sha256": "60656466a9116b0f089fa411e99f477e286347ab853b36eed4a40af3507bcda1"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_vl/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_vl/__init__.py",
+      "source_sha256": "ed59d92dad7e05280225dad7d556141b61c2390e2a343bdd18cfe31dcfcb04ac"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_vl/qwen2_vl_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_vl/qwen2_vl_gpu_patch_gen_config.py",
+      "source_sha256": "a864955be1e82a3030bf1269b3712471a0244064581442e71f85dbddaca6cd9f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen2_vl/generated/patched_modeling_qwen2_vl_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen2_vl/generated/patched_modeling_qwen2_vl_gpu.py",
+      "source_sha256": "8168c88c83d5bbc47afebdb56046a918067c6530f47df32106ba7bb43fadfc87"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3/__init__.py",
+      "source_sha256": "f9d7f88132fb9fcafa63a51c808c62bb939407c0239ee2a7e10be9ee2894dab9"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3/qwen3_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3/qwen3_gpu_patch_gen_config.py",
+      "source_sha256": "3a98cbc3e46b9df2fa6930e55fd29ac6eb82503f4301d684450287fc9a5665c2"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3/qwen3_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3/qwen3_npu_patch_gen_config.py",
+      "source_sha256": "b1857fd2fae50235a3fd127f517b672b49629b7b637ff77bca16779fdedc9ef7"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3/generated/patched_modeling_qwen3_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3/generated/patched_modeling_qwen3_gpu.py",
+      "source_sha256": "7e8e2165988425b15646bc55ab398017cc13b331c4bb64a2fb78645c4d48df4a"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3/generated/patched_modeling_qwen3_npu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3/generated/patched_modeling_qwen3_npu.py",
+      "source_sha256": "08d6406125f4b37e17b6362d5d7a686548deba1e901f4a1ed6048e35890752ef"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5/__init__.py",
+      "source_sha256": "27e3d0bc5ba438c84732e34442f312e7e3734007caff82bcaeda2d1e3f8f16a0"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5/qwen3_5_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5/qwen3_5_gpu_patch_gen_config.py",
+      "source_sha256": "0220c40da16f3046c214256547d78a1e05ee1e3cfc40f7226d85b6239e0c42e6"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5/qwen3_5_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5/qwen3_5_npu_patch_gen_config.py",
+      "source_sha256": "4527ba1e9e8ff9134e89dcf01e132bc2dc399cb0f0c396450d75ac16c2c197ca"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5/generated/patched_modeling_qwen3_5_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5/generated/patched_modeling_qwen3_5_gpu.py",
+      "source_sha256": "cb5e16f5315f15ae5bd853c1d7eb4ae74ea77376db37a71d23aab25974e0cca4"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5/generated/patched_modeling_qwen3_5_npu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5/generated/patched_modeling_qwen3_5_npu.py",
+      "source_sha256": "e2b50966eac6ff5ecd18fae708955a175afd5d630a874103abcba942b1fff188"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5_moe/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5_moe/__init__.py",
+      "source_sha256": "6f23f61a9e6df5e14c585e9fc4d459c461e4e8666256c802a5b50f747f62e85b"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5_moe/parallel_plan.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5_moe/parallel_plan.py",
+      "source_sha256": "fdb45520dfccb42414d8216c40a7fbee19135a9d9e706966867ca4a1c3abc131"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5_moe/qwen3_5_moe_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5_moe/qwen3_5_moe_gpu_patch_gen_config.py",
+      "source_sha256": "2a5f317c5ef58bb1c567008335edade9e7e8a262a73bb812f436d8c7896de6db"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5_moe/qwen3_5_moe_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5_moe/qwen3_5_moe_npu_patch_gen_config.py",
+      "source_sha256": "e01ca554d3ec93984f4f1e6029ebd19afbf864f8666631e38a333f9a32815bbc"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5_moe/generated/patched_modeling_qwen3_5_moe_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5_moe/generated/patched_modeling_qwen3_5_moe_gpu.py",
+      "source_sha256": "d9653d634f88b72367fe37cf0585a8150113213e15d43435e6d39ccee32a2883"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_5_moe/generated/patched_modeling_qwen3_5_moe_npu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_5_moe/generated/patched_modeling_qwen3_5_moe_npu.py",
+      "source_sha256": "4b183b19612e99c1220020153ed3736f38eed6d43d9a24bff97913f89fe95d6c"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_moe/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_moe/__init__.py",
+      "source_sha256": "b573ba2fba201e2edfc6acf1531019b66bbbbc59caf0f1cb24609c38212e65dc"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_moe/checkpoint_tensor_converter.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_moe/checkpoint_tensor_converter.py",
+      "source_sha256": "cc36fcf1f1dadd1153fdbdfa0f2a12fb388cbec527dc8fe23263bfc072271cde"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_moe/parallel_plan.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_moe/parallel_plan.py",
+      "source_sha256": "ca2f6cb29829df56243ea82333e05a253f32a0ed0039eacd13cad97b1d3a02c1"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_moe/qwen3_moe_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_moe/qwen3_moe_gpu_patch_gen_config.py",
+      "source_sha256": "74b59da58a0a8c4e54beb0fc24dad242ba2f0b41f3caf9df5ab45619b262dd9d"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_moe/qwen3_moe_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_moe/qwen3_moe_npu_patch_gen_config.py",
+      "source_sha256": "67d9a7a440ceb51a0a491113ced9ffe39d039c4b746d23969f761139026ba935"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_moe/generated/patched_modeling_qwen3_moe_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_moe/generated/patched_modeling_qwen3_moe_gpu.py",
+      "source_sha256": "54246091c6720cd02a10efb64f7653dc16a43e2d7b76dfef47d960d4dfc7eb26"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_moe/generated/patched_modeling_qwen3_moe_npu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_moe/generated/patched_modeling_qwen3_moe_npu.py",
+      "source_sha256": "83ab52e13363bed8815af3ea54fab3196ef008774387a16a447135526b855109"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_omni_moe/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_omni_moe/__init__.py",
+      "source_sha256": "91e299eb9cd8455309bb94a2077938cc2e7a8bb0e2a0bbbf3a5b1a699a2b8277"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_omni_moe/checkpoint_tensor_converter.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_omni_moe/checkpoint_tensor_converter.py",
+      "source_sha256": "f02c5ed4da24a0fe7b84051f89c01400398f25a6b8c3647f1a9923de220260ef"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_omni_moe/configuration_qwen3_omni_moe.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_omni_moe/configuration_qwen3_omni_moe.py",
+      "source_sha256": "b26deae1626a68bbb5c20fbe5ce10e542fbe643789f1b2c58c7123d41d7a2cd6"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_omni_moe/parallel_plan.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_omni_moe/parallel_plan.py",
+      "source_sha256": "07507ef859d308494871ecb22ff4cf2c3b8708641ab315e9062df4aff6360749"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_omni_moe/processing_qwen3_omni_moe.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_omni_moe/processing_qwen3_omni_moe.py",
+      "source_sha256": "8279a2fc70fcfa2f8ff2ad391f41d0915052713f3760ec49bae9c2b497134738"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_omni_moe/qwen3_omni_moe_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_omni_moe/qwen3_omni_moe_gpu_patch_gen_config.py",
+      "source_sha256": "aa458981a922a076e28305932e543b2dcb95faaad01a9cf278737ca022cf7d58"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_omni_moe/generated/patched_modeling_qwen3_omni_moe_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_omni_moe/generated/patched_modeling_qwen3_omni_moe_gpu.py",
+      "source_sha256": "77f8200546e897930a157ba78f8c3488317d8858bff6fe7a41fb378f757ef8c0"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl/__init__.py",
+      "source_sha256": "fba3660b64b1fb9a34aec93b19f66b9dacfe751a60e83dbe9ac53735b2bd2241"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl/qwen3_vl_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl/qwen3_vl_gpu_patch_gen_config.py",
+      "source_sha256": "306529da4e1ad1f315fa6df43a54c70ec12056a15a0c2dd7223bfe32ec18aac2"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl/qwen3_vl_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl/qwen3_vl_npu_patch_gen_config.py",
+      "source_sha256": "c56b03c5858618ea696001880e5baea3bc1c04cfa8d4b472ea0d594cd9f7d323"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl/generated/patched_modeling_qwen3_vl_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl/generated/patched_modeling_qwen3_vl_gpu.py",
+      "source_sha256": "a9562bfad70e1f556c6947904971b6fab2696f1102b81bfdec90b6ef9208294f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl/generated/patched_modeling_qwen3_vl_npu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl/generated/patched_modeling_qwen3_vl_npu.py",
+      "source_sha256": "d45d849f2afb25622eb84918832d9be148c8907b0f16604968808936cb955155"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl_moe/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl_moe/__init__.py",
+      "source_sha256": "18341483f6cb3d698661a85dceac7dfd7cd2d8de8c7f68413ed0cc86607e9251"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl_moe/checkpoint_tensor_converter.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl_moe/checkpoint_tensor_converter.py",
+      "source_sha256": "1d2a018dfc37b981b0da07374ccbb702752163f156c7ef9b386901803b69dca6"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl_moe/parallel_plan.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl_moe/parallel_plan.py",
+      "source_sha256": "fdb45520dfccb42414d8216c40a7fbee19135a9d9e706966867ca4a1c3abc131"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl_moe/qwen3_vl_moe_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl_moe/qwen3_vl_moe_gpu_patch_gen_config.py",
+      "source_sha256": "f02dca443758fbbbc88496f0928d784f6b47bd1ce8c780009c50b082a6ea1f78"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl_moe/qwen3_vl_moe_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl_moe/qwen3_vl_moe_npu_patch_gen_config.py",
+      "source_sha256": "bf3d31d6008693f65361d2af5e8131ac3cf14f17db86094487f55e24e559fffd"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl_moe/generated/patched_modeling_qwen3_vl_moe_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl_moe/generated/patched_modeling_qwen3_vl_moe_gpu.py",
+      "source_sha256": "ebd7db5021c06c0fd2b08e74ec13b65b09b7e72b6569895408c0c1b427879dc0"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/qwen3_vl_moe/generated/patched_modeling_qwen3_vl_moe_npu.py",
+      "source": "VeOmni/veomni/models/transformers/qwen3_vl_moe/generated/patched_modeling_qwen3_vl_moe_npu.py",
+      "source_sha256": "0a369c275dad272525bf07e636a00cdd4f3d3dd4c3e82919f0271eb4c8f69a1f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/seed_oss/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/seed_oss/__init__.py",
+      "source_sha256": "73a0926c27975610c7c38dd45e87aa253f8abbf3d0f91ab91b57c29611f3ab09"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/seed_oss/seed_oss_gpu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/seed_oss/seed_oss_gpu_patch_gen_config.py",
+      "source_sha256": "85b002b41e6a0fea61c62f53d82e9bc2e7b7c1d159dfbcab63b6a3c0aa0f44de"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/seed_oss/seed_oss_npu_patch_gen_config.py",
+      "source": "VeOmni/veomni/models/transformers/seed_oss/seed_oss_npu_patch_gen_config.py",
+      "source_sha256": "93492c0c0acb92d4a5d2c621a2f72a5ba0bc7e8ae45485c5521d9f8a34a5cf29"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/seed_oss/generated/patched_modeling_seed_oss_gpu.py",
+      "source": "VeOmni/veomni/models/transformers/seed_oss/generated/patched_modeling_seed_oss_gpu.py",
+      "source_sha256": "bbf133127c4bebc0ea979924449ff12259242c72dbb3de80fd9280a476d10c2e"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/seed_oss/generated/patched_modeling_seed_oss_npu.py",
+      "source": "VeOmni/veomni/models/transformers/seed_oss/generated/patched_modeling_seed_oss_npu.py",
+      "source_sha256": "853d67e5452f3587d876ce7f298c0c0b1f30eebd7e92828427433d2913fcee2f"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/wan/__init__.py",
+      "source": "VeOmni/veomni/models/transformers/wan/__init__.py",
+      "source_sha256": "3f9a8cdc4e1c08b7195a6e99a26a38533126066cc62e144a044e387352f1e5e2"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/wan/config_wan.py",
+      "source": "VeOmni/veomni/models/transformers/wan/config_wan.py",
+      "source_sha256": "c20872a8d6c03184221e7d757eeec205254fe3af32e52c2dcc5a62e60d070752"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/wan/device_patch.py",
+      "source": "VeOmni/veomni/models/transformers/wan/device_patch.py",
+      "source_sha256": "3d2e519bfc27caa7b814a2e022a85b21ce0deabe5086198f05316d02a0cb0da3"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/wan/modeling_wan.py",
+      "source": "VeOmni/veomni/models/transformers/wan/modeling_wan.py",
+      "source_sha256": "ae3864755cefe69ad03ed71a543c08b80704b510edfbabd66603592cec63ff80"
+    },
+    {
+      "path": "vendor/veomni/veomni/models/transformers/wan/npu_patch.py",
+      "source": "VeOmni/veomni/models/transformers/wan/npu_patch.py",
+      "source_sha256": "83e4fe7ff4439db80c1355c41bda2ac9f464a11172ac3dfea892a3a76acc3fd2"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/__init__.py",
+      "source": "VeOmni/veomni/ops/__init__.py",
+      "source_sha256": "f0ed09b6c93769c1be7a69aa63c2fd302ad4945296bdd0246e60290fb0107a2c"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/dispatch.py",
+      "source": "VeOmni/veomni/ops/dispatch.py",
+      "source_sha256": "86bea0225547b328e5d14367c27cbbebd9e5999ea016ad06993c24b67dad8f7d"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernel_registry.py",
+      "source": "VeOmni/veomni/ops/kernel_registry.py",
+      "source_sha256": "46ff907f6b162a6f15044d7a9c5e7edc1b51dbbea6cb40657f01c97955a42e0a"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/batch_invariant_ops/__init__.py",
+      "source": "VeOmni/veomni/ops/batch_invariant_ops/__init__.py",
+      "source_sha256": "c16df6fb174d80170c543ae0c7ee1efccefbdce68c60c9c0f7c9f20b148b267c"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/batch_invariant_ops/batch_invariant_ops.py",
+      "source": "VeOmni/veomni/ops/batch_invariant_ops/batch_invariant_ops.py",
+      "source_sha256": "fd8bca2a5db27cef331bbe70de1988acadc9d02c1a658083fc045ba5cb62d3e7"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/config/__init__.py",
+      "source": "VeOmni/veomni/ops/config/__init__.py",
+      "source_sha256": "7999b440dafbd3733972a39ffc2ef4e5b26a68f97a32107954312f2786e1f813"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/config/registry.py",
+      "source": "VeOmni/veomni/ops/config/registry.py",
+      "source_sha256": "4fd297a8b32d69329455164a8c879dfb88a31ca0c49b76ddb91c2f32cb7b16b1"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/config/singleton.py",
+      "source": "VeOmni/veomni/ops/config/singleton.py",
+      "source_sha256": "ff70e158f392cd5ed74e4d2cebf98ee1ba8dbf5cf977ebf605b14162f9646b68"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/__init__.py",
+      "source_sha256": "885ab227f54a66c5080e2b05272d680310ba34d5723cffb6311b7a1daa270515"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/attention/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/attention/__init__.py",
+      "source_sha256": "a07683c85ee17cf2d2f21ec5b39db56c399f4621ecadbff6c60d491da35b45dc"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/cross_entropy/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/cross_entropy/__init__.py",
+      "source_sha256": "39105e746892e9783475f0dd25e1ed1f7615bc0c958be6b67290f5e7f7dfb706"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/cross_entropy/chunk_logprobs.py",
+      "source": "VeOmni/veomni/ops/kernels/cross_entropy/chunk_logprobs.py",
+      "source_sha256": "b4c1caade0c444eadb920c6f6ae17422e59ccf7403b5499419a530aaa9dfdab3"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/cross_entropy/chunk_loss.py",
+      "source": "VeOmni/veomni/ops/kernels/cross_entropy/chunk_loss.py",
+      "source_sha256": "3cd9c740e32d5dc1fdb8497e02a87db081fc68f4844314af1d89a05dbe43e4be"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/cross_entropy/chunk_topk_distill.py",
+      "source": "VeOmni/veomni/ops/kernels/cross_entropy/chunk_topk_distill.py",
+      "source_sha256": "0a3d84654fb09f02658fe54bbf2562968a80be203b5b6d36353e29947119a13b"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/cross_entropy/eager.py",
+      "source": "VeOmni/veomni/ops/kernels/cross_entropy/eager.py",
+      "source_sha256": "061d6ca924b7abe283c3062252f478d39819922e85479f2a964ff6bd7fea1d20"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/cross_entropy/liger.py",
+      "source": "VeOmni/veomni/ops/kernels/cross_entropy/liger.py",
+      "source_sha256": "0fe28a85aa5cdb29630ef510a7febf9f3fe8da4fe33c5ef8513f4c894504bf5f"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/deepseek_sparse_attention/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/deepseek_sparse_attention/__init__.py",
+      "source_sha256": "53ea2150755c45350edfedb83f47ebea954097d008d5f52467109ece80e16bfd"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/deepseek_sparse_attention/flashmla_cudnn.py",
+      "source": "VeOmni/veomni/ops/kernels/deepseek_sparse_attention/flashmla_cudnn.py",
+      "source_sha256": "a383afb2a5bdb8156693a2628f4e4a05cb658c176138f40fad8cd8e87e983454"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/__init__.py",
+      "source_sha256": "0483eef65190e87ccda78910f7065c7ab893f5305d2c00a28e5ca0940d84eb17"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/npu_causal_conv1d.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/npu_causal_conv1d.py",
+      "source_sha256": "448d80683bf03cb3a93be50ffe83bf2e1ae8fe3f0e96a4577ea3fec47792a51a"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/npu_rms_norm_gated.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/npu_rms_norm_gated.py",
+      "source_sha256": "967fa7a066780cb59e260a3d513246d782c7a011a5814b2c33571f9296264e07"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/__init__.py",
+      "source_sha256": "47b9137ef7f703fe4322e040fd910b2b29d9fa2103ac016220ed89a559a91d9f"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/causal_conv1d.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/causal_conv1d.py",
+      "source_sha256": "79a5a8c22a6ae4e5ee57e07ef3a19768d29d2ef34ea2725f77c3f1ecad895648"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/chunk_gated_delta_rule_mm.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/chunk_gated_delta_rule_mm.py",
+      "source_sha256": "6c216d85888118c704ef877fde0243cb87c6da27b98990b2862824bec8b84866"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/__init__.py",
+      "source_sha256": "ded44e84afffa4926d604c36c65406363761c3f9693c6dfb0c4af3d88edcbd97"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/chunk_delta_h.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/chunk_delta_h.py",
+      "source_sha256": "2bb36fae449a4e4c1365a63ce0c0609a23d6c1739ba7002e90fbe019b6257fec"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/chunk_o.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/chunk_o.py",
+      "source_sha256": "7d1bb8533cbbc9d6207e43e7b04ed79f6bddc5fcc1fd4b9c32a9ab76fb5ec919"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/chunk_scaled_dot_kkt.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/chunk_scaled_dot_kkt.py",
+      "source_sha256": "fb3d6dd8628b4725fdd790e98f1c4ff4171c8ac50faf74f408c622182648f8bb"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/convolution.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/convolution.py",
+      "source_sha256": "f99aff9528540fd4783bdef20923b69b1afa48e533e77b1a569bc41f459968c8"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/cumsum.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/cumsum.py",
+      "source_sha256": "f4c4bf99818756275e4355641d285806bb618687ca5fd0aca73a616337e10eee"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/solve_tril.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/solve_tril.py",
+      "source_sha256": "61b292d3957ad5388f7798705b87fa5f0915021841046e5365f3c7aaa3665fbf"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/utils.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/utils.py",
+      "source_sha256": "c3352256232bdd4f38d003f5637992a85a8bd454fb686e57027414f165b35732"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/wy_fast.py",
+      "source": "VeOmni/veomni/ops/kernels/gated_delta_rule/_ascend/triton/wy_fast.py",
+      "source_sha256": "bf0310b79d6c1438008a5000aae08b1837631f4207282844713c5ddd8fbaf56e"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/load_balancing_loss/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/load_balancing_loss/__init__.py",
+      "source_sha256": "a1af8a2d1ac9afadf1a1ff0b929d2d92275384bd3031c792e4431e3e0fff5981"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/load_balancing_loss/eager.py",
+      "source": "VeOmni/veomni/ops/kernels/load_balancing_loss/eager.py",
+      "source_sha256": "3a9f8b376c5349c1b26ad221b129c7be20d578d6b0a2aab6f04fbfb7fd43f11f"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/load_balancing_loss/triton.py",
+      "source": "VeOmni/veomni/ops/kernels/load_balancing_loss/triton.py",
+      "source_sha256": "a4fdb86df1943cf47c7cff7cc5a31103dc6e04806d2b308457415a9e92315af9"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/__init__.py",
+      "source_sha256": "076f896ace07771c323403574ac9a22b24402bd2737ab33b0c0de84653db1dac"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_scatter.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_scatter.py",
+      "source_sha256": "c08dc1299c43ac3cdeaa65123df1df8697917063f273be2617e1884454be2ef5"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/group_gemm.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/group_gemm.py",
+      "source_sha256": "c6d70bfb7422d8c27b29a143e241c49bca5ab07a9385550e69beb12e176033d9"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/npu_group_gemm.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/npu_group_gemm.py",
+      "source_sha256": "b0afb4879ea45cdf1d13bfa4f2f7334aa74ac53805b172720bacfd07966deb2f"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/quack_gemm.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/quack_gemm.py",
+      "source_sha256": "3f90b6eb59de1e3044656e0ef390f430ce56778e7defff4aab4b0d07799a6a52"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/quack_gemm_interleave_gate_up.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/quack_gemm_interleave_gate_up.py",
+      "source_sha256": "70963bdc8a8432f2a784677bcf16e7540737cb324701346533ea316e5fb237c8"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/__init__.py",
+      "source_sha256": "ced14be479d27e864cf3557c37d8abe00d2204ba6c030620bf48ea85e25a5921"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/kernel/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/kernel/__init__.py",
+      "source_sha256": "ced14be479d27e864cf3557c37d8abe00d2204ba6c030620bf48ea85e25a5921"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/kernel/group_gemm.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/kernel/group_gemm.py",
+      "source_sha256": "70116880044a9fe97d7ded8011277c3d236ca21e3cc11576aa936596bbca0915"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/kernel/moe.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/kernel/moe.py",
+      "source_sha256": "4afccecea1e0c52693b55187327dab84de8d36d053b803b62d53bc7f818ab072"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/kernel/npu_group_gemm.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/kernel/npu_group_gemm.py",
+      "source_sha256": "7f7c2f960e41ff748bd9ca0d686530287498f1cd6b5ff78ec7875c64a912ebbb"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/kernel/triton_utils/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/kernel/triton_utils/__init__.py",
+      "source_sha256": "ced14be479d27e864cf3557c37d8abe00d2204ba6c030620bf48ea85e25a5921"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/kernel/triton_utils/activation.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/kernel/triton_utils/activation.py",
+      "source_sha256": "19c183fe5bd29444586a54a129414d5f4b79ebba0e58c0b5e4cafee75cf84137"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/kernel/triton_utils/memory.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/kernel/triton_utils/memory.py",
+      "source_sha256": "070d0de9c420c44daf4b423cccb2b5bd144b1fb5137142b7b84e7db32d7d5b56"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/kernel/triton_utils/utils.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/kernel/triton_utils/utils.py",
+      "source_sha256": "09e7d34dd88216694d07692df80e6db8611aa24df9563c3c024b50af61ec2d12"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/utils/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/utils/__init__.py",
+      "source_sha256": "ced14be479d27e864cf3557c37d8abe00d2204ba6c030620bf48ea85e25a5921"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/utils/benchmark_utils.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/utils/benchmark_utils.py",
+      "source_sha256": "2a038d11dba0fdb138d5464a753059af6b17069995426577ac22f8d39d9b5f36"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/utils/config.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/utils/config.py",
+      "source_sha256": "d6a79bb8b43c87b68cf6dafebeed30382e2935c3771a4a7c930245ce860abe9a"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/utils/device.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/utils/device.py",
+      "source_sha256": "cffc814e0c396ff2f59b2672b5009b9f304b4dbf1c242b261f514f77b8bb8cb3"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/utils/envvars.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/utils/envvars.py",
+      "source_sha256": "2c0e816a20c5d0cfccf1497c50a78203c7aecc51fb4a08eefafaa33b2f22e8d7"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/utils/kernel.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/utils/kernel.py",
+      "source_sha256": "261363ce167e5dfc4e66a5a86bc7c24d6d36ff94c83f421050b98a7455a9b20d"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/utils/path.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/utils/path.py",
+      "source_sha256": "82100f20fdf6aa4455dde917606e2f2b36fc062ff23db59f0f4aad01e7751d2d"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/moe/_kernels/utils/pretuned.py",
+      "source": "VeOmni/veomni/ops/kernels/moe/_kernels/utils/pretuned.py",
+      "source_sha256": "10477cb986124deae7a5bdc38728846896719bc984c075076b85d92fea50d983"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/rms_norm/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/rms_norm/__init__.py",
+      "source_sha256": "64de5a27cff2f81118403badfec0b699b576b57b294eac0c8a141810c6bfb3d1"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/rms_norm/npu.py",
+      "source": "VeOmni/veomni/ops/kernels/rms_norm/npu.py",
+      "source_sha256": "27d7004a8cd5757e4b71d46bfd90c39e3a995aa2d011524ae25c277f32132851"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/rms_norm/triton_batch_invariant.py",
+      "source": "VeOmni/veomni/ops/kernels/rms_norm/triton_batch_invariant.py",
+      "source_sha256": "d024b10e6cae888ef84d372eb6359a719c9bf25bd3f69c5547b80e3f372ea2f6"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/rotary/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/rotary/__init__.py",
+      "source_sha256": "e2bb7e36d8ddd19fc817d3bda29253ef8aae6d04a5ee7e3cd9072b5d0dea4611"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/rotary/npu.py",
+      "source": "VeOmni/veomni/ops/kernels/rotary/npu.py",
+      "source_sha256": "dd1bc7c68c29a5a9065eecc800f66e18f9b060851e4fa481c4e96ce8f22e038e"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/rotary/triton_deterministic.py",
+      "source": "VeOmni/veomni/ops/kernels/rotary/triton_deterministic.py",
+      "source_sha256": "e547f2ec243e090813c01865161ade681731be05b9d3ed539e32ef099ce342a0"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/rotary/triton_wan.py",
+      "source": "VeOmni/veomni/ops/kernels/rotary/triton_wan.py",
+      "source_sha256": "c17d14f9b264b450c9d37d0ee7bf0af26348700a1768535e3009e6f4362d123f"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/kernels/swiglu/__init__.py",
+      "source": "VeOmni/veomni/ops/kernels/swiglu/__init__.py",
+      "source_sha256": "fab95f7671fc8713269d0ed6b4fe817bdc61112e6354892c6bfe33977f5a15b3"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/liger/__init__.py",
+      "source": "VeOmni/veomni/ops/liger/__init__.py",
+      "source_sha256": "fbb5a798b3821e759e4c44bebbe94020e9125f7c6baa854313c6f62fdc4b00d3"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/platform/__init__.py",
+      "source": "VeOmni/veomni/ops/platform/__init__.py",
+      "source_sha256": "6adba061fc32e1e8a8eaf3b3cee0d878e6b72f66e47c1f9fce3cab19a04b489f"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/platform/npu/__init__.py",
+      "source": "VeOmni/veomni/ops/platform/npu/__init__.py",
+      "source_sha256": "783903afebc83c59dd922d8dc45963fa03989ee8b8324290692a2e095bf586a0"
+    },
+    {
+      "path": "vendor/veomni/veomni/ops/platform/npu/hccl_premul_sum.py",
+      "source": "VeOmni/veomni/ops/platform/npu/hccl_premul_sum.py",
+      "source_sha256": "934834eac8a4efc75413f87388e64d79044bca1454b0b883a423ef84d0803343"
+    },
+    {
+      "path": "vendor/veomni/veomni/optim/__init__.py",
+      "source": "VeOmni/veomni/optim/__init__.py",
+      "source_sha256": "04f9577a5b70280d7b39301ff63737e47fcaa5b2c0f545000abdab48416eff51"
+    },
+    {
+      "path": "vendor/veomni/veomni/optim/lr_scheduler.py",
+      "source": "VeOmni/veomni/optim/lr_scheduler.py",
+      "source_sha256": "cf1fd1986c1d4ad596682d1dfada4d7bb69e46e8edbc05b26e7620d37a0e23c8"
+    },
+    {
+      "path": "vendor/veomni/veomni/optim/muon.py",
+      "source": "VeOmni/veomni/optim/muon.py",
+      "source_sha256": "6aff5170dcbc038d16f7730bf29439dcb125cd35d9fb2b6dab2a5c19cdbbf18e"
+    },
+    {
+      "path": "vendor/veomni/veomni/optim/optimizer.py",
+      "source": "VeOmni/veomni/optim/optimizer.py",
+      "source_sha256": "0ecea9ec6bcc1be71ba0e954b52daac0864edad35d59c17b48e2906a7cd57f7e"
+    },
+    {
+      "path": "vendor/veomni/veomni/patchgen/__init__.py",
+      "source": "VeOmni/veomni/patchgen/__init__.py",
+      "source_sha256": "8a04b57fca76f247d71f2f18ca58fc2e24681959e4e7810deee9cc691f89407f"
+    },
+    {
+      "path": "vendor/veomni/veomni/patchgen/check_patchgen.py",
+      "source": "VeOmni/veomni/patchgen/check_patchgen.py",
+      "source_sha256": "98c592ee966d62edcebcaa203c13a6ef57b32b50e6a900a016047d8cc95632eb"
+    },
+    {
+      "path": "vendor/veomni/veomni/patchgen/codegen.py",
+      "source": "VeOmni/veomni/patchgen/codegen.py",
+      "source_sha256": "32d1f3a38dd891783bcbf08057176e3ebaa6d80aeab2647aa77519712fdaf461"
+    },
+    {
+      "path": "vendor/veomni/veomni/patchgen/patch_spec.py",
+      "source": "VeOmni/veomni/patchgen/patch_spec.py",
+      "source_sha256": "1044ecf6b725485f75f37f3e13f5c27e6f65b580efb0425a58ef3bb36ee4a564"
+    },
+    {
+      "path": "vendor/veomni/veomni/patchgen/run_codegen.py",
+      "source": "VeOmni/veomni/patchgen/run_codegen.py",
+      "source_sha256": "1049b8d139914aaaafe85a861e3ec2ecc16f148b9a125cfa00c1defb1da84f44"
+    },
+    {
+      "path": "vendor/veomni/veomni/schedulers/flow_match.py",
+      "source": "VeOmni/veomni/schedulers/flow_match.py",
+      "source_sha256": "5a1d3ac920ea1b3b7fe1ee4027c46833c03d5a48f099d2f9bce0a054f9448d6d"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/__init__.py",
+      "source": "VeOmni/veomni/trainer/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/base.py",
+      "source": "VeOmni/veomni/trainer/base.py",
+      "source_sha256": "67ac3837a0876f01c56b17f1748b248c581e47db9133fc3a5c1e9f7b1aa8975f"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/base_rl_trainer.py",
+      "source": "VeOmni/veomni/trainer/base_rl_trainer.py",
+      "source_sha256": "5ca63701226441f3e7048387c4bdf993982984bda16cca7c4bdeef79a73f9f28"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/dit_trainer.py",
+      "source": "VeOmni/veomni/trainer/dit_trainer.py",
+      "source_sha256": "52a3e547bff09c29eb93d987fe8d21ce212f414e571dcb7cc994bac72a76e93f"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/text_dpo_trainer.py",
+      "source": "VeOmni/veomni/trainer/text_dpo_trainer.py",
+      "source_sha256": "5fd9fce9dc6ced78e9740ba46bd4780c06bf3c365effd686df632b9744a62c69"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/text_trainer.py",
+      "source": "VeOmni/veomni/trainer/text_trainer.py",
+      "source_sha256": "619cbacf132b9f2c4cd91e61d19709572db27827a8992258ac33a8a03a5c0ae2"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/vlm_trainer.py",
+      "source": "VeOmni/veomni/trainer/vlm_trainer.py",
+      "source_sha256": "096e81b3861c4146b9f205e06c6920adf16b66037c62d94dcc0be82c1da9db1d"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/callbacks/__init__.py",
+      "source": "VeOmni/veomni/trainer/callbacks/__init__.py",
+      "source_sha256": "4d53c4e3f9f24ca268cbe88d0fd12607dd5e8acfec2cb139867f4ef4e3cae7fb"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/callbacks/base.py",
+      "source": "VeOmni/veomni/trainer/callbacks/base.py",
+      "source_sha256": "a6f34140b3db36bb0d3fdef2a86e957de8ae428c1128d72cf382f03ccedc40fe"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/callbacks/checkpoint_callback.py",
+      "source": "VeOmni/veomni/trainer/callbacks/checkpoint_callback.py",
+      "source_sha256": "f59c813f74b67c314e9ddcf357f66b9bdf189ed9be1466eda5228c66c98833ab"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/callbacks/evaluate_callback.py",
+      "source": "VeOmni/veomni/trainer/callbacks/evaluate_callback.py",
+      "source_sha256": "4ea30e6d24ed65c9f43caf0629d54357c14e408381bbf86ca8a1d4e24ecab11f"
+    },
+    {
+      "path": "vendor/veomni/veomni/trainer/callbacks/trace_callback.py",
+      "source": "VeOmni/veomni/trainer/callbacks/trace_callback.py",
+      "source_sha256": "a3674df2dcd5a17403a5dd822ef94127742d1e9a4361179cc588d8d41062ab70"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/__init__.py",
+      "source": "VeOmni/veomni/utils/__init__.py",
+      "source_sha256": "ced14be479d27e864cf3557c37d8abe00d2204ba6c030620bf48ea85e25a5921"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/checkpoint_utils.py",
+      "source": "VeOmni/veomni/utils/checkpoint_utils.py",
+      "source_sha256": "f48e1997ea34a1e9a093fc469384d7e587e3efffb9437b619ffb34f97dc45a43"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/constants.py",
+      "source": "VeOmni/veomni/utils/constants.py",
+      "source_sha256": "cae11eeed9b4ba380f5496904876c96d24620d9b3ecd5c76adf72dc87cb42eb1"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/count_flops.py",
+      "source": "VeOmni/veomni/utils/count_flops.py",
+      "source_sha256": "c9b753dee71bbb5d6b6111609f465279d1b4e6ffbd91349513d0d4ac6451b0ce"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/device.py",
+      "source": "VeOmni/veomni/utils/device.py",
+      "source_sha256": "f965ffe82f077d44f412664d813c166f630d697dd1465c5f7951f14c62605363"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/dist_utils.py",
+      "source": "VeOmni/veomni/utils/dist_utils.py",
+      "source_sha256": "f2df256663727ad2d1970141f06867f03954898ebf507b2ffdb2c4d0f44b4139"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/dit_utils.py",
+      "source": "VeOmni/veomni/utils/dit_utils.py",
+      "source_sha256": "4117b69ae5692e1b8628dd91fb65fad61ca4a4c57e2958e87f8201cf0c6a4d6a"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/env.py",
+      "source": "VeOmni/veomni/utils/env.py",
+      "source_sha256": "acb3fb3edce021ced8c775f2bb54b97c81c972df8a3c44c31ec667528d3facc1"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/fs.py",
+      "source": "VeOmni/veomni/utils/fs.py",
+      "source_sha256": "a0a55ebe5499c7eae19d3cf47b031e2b816d10a3b2fbbe060a673d035e4914fe"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/hdfs_io.py",
+      "source": "VeOmni/veomni/utils/hdfs_io.py",
+      "source_sha256": "f25d974777eca19bd90993cfe8a3267acedfd18e7f3d52a419de31416b8ed29c"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/helper.py",
+      "source": "VeOmni/veomni/utils/helper.py",
+      "source_sha256": "4f171bc5b13fb85332a49a48165d9fb380b612ba5d037937fb55c6901e996ac0"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/import_utils.py",
+      "source": "VeOmni/veomni/utils/import_utils.py",
+      "source_sha256": "40b1cb4f7a39661f71cdc0d256d27b84f1e95382683e8d779bc1aeb009377148"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/logging.py",
+      "source": "VeOmni/veomni/utils/logging.py",
+      "source_sha256": "91a613a68a5a32b239900bd72cfdf5d172996fec37bf67a69b0cefa699c9fc5a"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/lora_utils.py",
+      "source": "VeOmni/veomni/utils/lora_utils.py",
+      "source_sha256": "3721ec29b61a7515f9ae16eac852a36bfc50bc5f66998ad6e3e95d4c3e4752fe"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/loss_utils.py",
+      "source": "VeOmni/veomni/utils/loss_utils.py",
+      "source_sha256": "39fc3bdd865d5729fb30174de2db7ee24501ff7031fee6e2786fd9c35a6c59b3"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/model_outputs.py",
+      "source": "VeOmni/veomni/utils/model_outputs.py",
+      "source_sha256": "07f9f9583d2443c371f26415c8c4a20ceeb3d3021dc9aa7cd5ddd9c4619135c7"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/model_utils.py",
+      "source": "VeOmni/veomni/utils/model_utils.py",
+      "source_sha256": "fc4874db144ac2d21c5ead866c7b79151dbbf6e2d1b3998011f56bab23465d7c"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/moe_monitor.py",
+      "source": "VeOmni/veomni/utils/moe_monitor.py",
+      "source_sha256": "12be9bf2148abdfdfbd265df710c7ca1586efa0b7b6159879f7455bb36d61c47"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/moe_router_replay.py",
+      "source": "VeOmni/veomni/utils/moe_router_replay.py",
+      "source_sha256": "d381fa3b171ecdcd154dc25607e4befe142f5b63e2250936192f9d46c79da693"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/multisource_utils.py",
+      "source": "VeOmni/veomni/utils/multisource_utils.py",
+      "source_sha256": "774600a1f6756ac19aa73406fd7ea50fd383fb97d514dc231e01272158fac510"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/recompute_utils.py",
+      "source": "VeOmni/veomni/utils/recompute_utils.py",
+      "source_sha256": "89a8d19f20204bc509df3a3947ecbb071ecc41dac78206649353f71b6593b7c5"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/registry.py",
+      "source": "VeOmni/veomni/utils/registry.py",
+      "source_sha256": "0af48713ebaf528fa0f049ebaff638f993e33242e8c72aee8f3588c9f6192487"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/save_safetensor_utils.py",
+      "source": "VeOmni/veomni/utils/save_safetensor_utils.py",
+      "source_sha256": "ae11805ec350cff15f0a0ce6b9efcd58601f41e00787f82d3b2dee60c7073271"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/seqlen_pos_transform_utils.py",
+      "source": "VeOmni/veomni/utils/seqlen_pos_transform_utils.py",
+      "source_sha256": "d41888ddb5cd3e6352f8f09235269321ac074c6236b114ba51a528ad85921487"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/data_balance/balance_sorting_algo.py",
+      "source": "VeOmni/veomni/utils/data_balance/balance_sorting_algo.py",
+      "source_sha256": "a013ca153f5d35940bfcfa6229e5954ce13ac7ed1cc70e073d2b05366e8309fa"
+    },
+    {
+      "path": "vendor/veomni/veomni/utils/data_balance/data_balance.py",
+      "source": "VeOmni/veomni/utils/data_balance/data_balance.py",
+      "source_sha256": "fa6c707bd600b6abba3d81dc47a82ad44ac66a36a6cd1b1e3fce5279e3e93f0d"
+    },
+    {
+      "path": "src/reanchor/training/__init__.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/__init__.py",
+      "source_sha256": "d065520438516ac7a3fce0d3a1a06d5b22c17b0444c4a35cdfd52afed7d954ec"
+    },
+    {
+      "path": "src/reanchor/training/losses.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/losses.py",
+      "source_sha256": "c50e0bc41f38c3e47270526989727b8c5ef7b49a95f1ee1db07fbadecae74730"
+    },
+    {
+      "path": "src/reanchor/training/masks.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/masks.py",
+      "source_sha256": "cdd97a42e7c373f83728e4bcc73558a9900116577be148b345d97de3bfa5e9fc"
+    },
+    {
+      "path": "src/reanchor/training/qwen_masking.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/qwen_masking.py",
+      "source_sha256": "2b8e3df65a6084b30e80892d6ce30b3573760acb2b443d785cfcbb3f817ea8c3"
+    },
+    {
+      "path": "src/reanchor/training/checkpoint_contract.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/checkpoint_contract.py",
+      "source_sha256": "8df01794081bced621d2ea4736e42be6c5f0f8d3f898e22a9624d4e1dc565e4d"
+    },
+    {
+      "path": "src/reanchor/training/collator.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/collator.py",
+      "source_sha256": "9ff7caf5ca70ac449c86c55852486ee9d740a644566786cb82c2dc84bdcaf036"
+    },
+    {
+      "path": "src/reanchor/training/config.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/config.py",
+      "source_sha256": "e82f9d39b2bc9b01209857847efd7e347eac09bdd044bdbf92bbaf606dae7720"
+    },
+    {
+      "path": "src/reanchor/training/observability.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/observability.py",
+      "source_sha256": "be80c51d737669e7ddbe37a0484de38be65210274def5e151229d411787eb8b2"
+    },
+    {
+      "path": "src/reanchor/training/optimizer.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/optimizer.py",
+      "source_sha256": "23e072ef98f5909d185c897d1deb3ade040a005047e761d3cc5d4443116cdbc7"
+    },
+    {
+      "path": "src/reanchor/training/pretokenized.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/pretokenized.py",
+      "source_sha256": "ae7bd70163840bbe1f7ccd202b026eced9eb2c9bfd45c185b14d47777d3d5197"
+    },
+    {
+      "path": "src/reanchor/training/trainer.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/trainer.py",
+      "source_sha256": "2e3c0590c2b0efe5bbe83d3fc851a30ba4006493628b0e750c62ce9836fbc8ce"
+    },
+    {
+      "path": "src/reanchor/training/prompt_contract.py",
+      "source": "VeOmni/projects/reanchor_qwen3/reanchor_qwen3/prompt_contract.py",
+      "source_sha256": "70d865dde4e1cb404f01da31cc7ac78990267a41ad1273632c3db37f45b1cf58"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/qwen3_bd/__init__.py",
+      "source": "dInfer/python/dinfer/qwen3_bd/__init__.py",
+      "source_sha256": "24a974c990a663ad07b9bde2ae2a9b843daffad41bdd6173c08f602e706e01b7"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/qwen3_bd/__main__.py",
+      "source": "dInfer/python/dinfer/qwen3_bd/__main__.py",
+      "source_sha256": "635f6181bb7371f9508ff891c7a1aab993fc431db75f0151f28e382f1d4f69b6"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/qwen3_bd/contract.py",
+      "source": "dInfer/python/dinfer/qwen3_bd/contract.py",
+      "source_sha256": "4079099c62ffe5b016f8165d34d76e25c2b93c0bb97b3281f189d2ce0c30b9d1"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/qwen3_bd/engine.py",
+      "source": "dInfer/python/dinfer/qwen3_bd/engine.py",
+      "source_sha256": "98823d9de56a10fd0a68456cf1142554a81f324016df8581785a2fa06891ef41"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/qwen3_bd/evaluation.py",
+      "source": "dInfer/python/dinfer/qwen3_bd/evaluation.py",
+      "source_sha256": "883ecface227ab2b71dcbb10804605c92016aa89dc81a30cfbd5ea670fc92326"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/qwen3_bd/model.py",
+      "source": "dInfer/python/dinfer/qwen3_bd/model.py",
+      "source_sha256": "02876a74ab53b5af7a310aa6c87e9394117f8f4e1e4884fb59713b8fa011b0c1"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/decoding/qwen3_bd.py",
+      "source": "dInfer/python/dinfer/decoding/qwen3_bd.py",
+      "source_sha256": "b8443f031cc851a9f95e8ffac13cd9b87aed11bd8ae635efd80eddd59422f1b1"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/decoding/parallel_strategy.py",
+      "source": "dInfer/python/dinfer/decoding/parallel_strategy.py",
+      "source_sha256": "fd75e4758b0e3fac6d79bdd5bf7fd48bfa7272f02fbfe85e1faa139c2970910b"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/decoding/utils.py",
+      "source": "dInfer/python/dinfer/decoding/utils.py",
+      "source_sha256": "06b97630ff8da7306870a533c0def7925001552c871ae6c82e2b0426a5f6f76d"
+    },
+    {
+      "path": "vendor/dinfer/dinfer/decoding/__init__.py",
+      "source": "dInfer/python/dinfer/decoding/__init__.py",
+      "source_sha256": "f613f69ddda70462edf7e04a583b6bca13c6ae924bd6392da2cdb1bd717c74b8"
+    },
+    {
+      "path": "tests/training/test_collator_losses.py",
+      "source": "VeOmni/projects/reanchor_qwen3/tests/test_collator_losses.py",
+      "source_sha256": "df9adddc8a296be564973da67d23c7cbac157b48a17f483b813def39a5bd66b0"
+    },
+    {
+      "path": "tests/training/test_masks.py",
+      "source": "VeOmni/projects/reanchor_qwen3/tests/test_masks.py",
+      "source_sha256": "d711f5acaea121cc8f9b5e1af55056edd6bc950d8913e58c44f18c1ba0860601"
+    },
+    {
+      "path": "tests/training/test_checkpoint_contract.py",
+      "source": "VeOmni/projects/reanchor_qwen3/tests/test_checkpoint_contract.py",
+      "source_sha256": "75ced4248e34cf971f463979f9abcee4c8da3aedc92eeeda1f722e866826b0c1"
+    },
+    {
+      "path": "tests/training/test_document_epoch_optimizer.py",
+      "source": "VeOmni/projects/reanchor_qwen3/tests/test_document_epoch_optimizer.py",
+      "source_sha256": "f669899037dcb8d7e8833adaa46c87f011474d98c04bd343b2fedcb91d44e65e"
+    },
+    {
+      "path": "tests/training/test_pretokenized.py",
+      "source": "VeOmni/projects/reanchor_qwen3/tests/test_pretokenized.py",
+      "source_sha256": "bb35b5ac4eea290f993b370827531fad87cb38e3a6c11e62048c93c272393b6c"
+    },
+    {
+      "path": "tests/training/test_prompt_contract.py",
+      "source": "VeOmni/projects/reanchor_qwen3/tests/test_prompt_contract.py",
+      "source_sha256": "b87bc07f9fd78eba5cd62db58cc65f161bbcef98e243d22df94969e8f8484887"
+    },
+    {
+      "path": "tests/training/test_flex_attention.py",
+      "source": "VeOmni/projects/reanchor_qwen3/tests/test_flex_attention.py",
+      "source_sha256": "301fa1d40870513235a02112ef6cb2d8477412c43c875d1260888267f3198872"
+    },
+    {
+      "path": "tests/inference/test_qwen3_bd_engine.py",
+      "source": "dInfer/tests/test_qwen3_bd_engine.py",
+      "source_sha256": "569a12793f1070318513e5fa1f23e755c22265ba58f310702348e6ce38cfea48"
+    },
+    {
+      "path": "tests/inference/test_qwen3_bd_integration.py",
+      "source": "dInfer/tests/test_qwen3_bd_integration.py",
+      "source_sha256": "b98baeccdc5de5957ec0c879ee19a2e53fec5a217e64a95af6593b72c360235c"
+    },
+    {
+      "path": "tests/inference/test_qwen3_bd_evaluation.py",
+      "source": "dInfer/tests/test_qwen3_bd_evaluation.py",
+      "source_sha256": "66385e10cb9fbc493356499c4d2653cac2f0135c8b66e264f0c83653f96736eb"
+    },
+    {
+      "path": "tests/inference/test_qwen3_bd_prompt_export.py",
+      "source": "dInfer/tests/test_qwen3_bd_prompt_export.py",
+      "source_sha256": "ecc210462e600b70fe6471563d3ab8982b50f6716f2b70e9c68eeeb66949343d"
+    },
+    {
+      "path": "scripts/internal/benchmark_dataset_qwen3_bd.py",
+      "source": "dInfer/benchmarks/benchmark_dataset_qwen3_bd.py",
+      "source_sha256": "312beb508d137e40cc352da36747220604c068e0dcea87734592ddd26c430d1c"
+    },
+    {
+      "path": "scripts/internal/score_ruler.py",
+      "source": "dInfer/benchmarks/score_ruler.py",
+      "source_sha256": "c731781efbf19b1ebc239ef4c991cc1bdebffb38b604e46b77793dc05845794a"
+    },
+    {
+      "path": "src/reanchor/ruler/ruler_niah.py",
+      "source": "OpenCompass/opencompass/datasets/ruler/ruler_niah.py",
+      "source_sha256": "397b2b023c9c88fdc36041d82a71de21e7b71979893862173e628af832bcef7b"
+    },
+    {
+      "path": "src/reanchor/ruler/ruler_qa.py",
+      "source": "OpenCompass/opencompass/datasets/ruler/ruler_qa.py",
+      "source_sha256": "a753601befe8e6f4341b1c40ff4ebc710429e8f2098ead00e79aab8929a63da7"
+    },
+    {
+      "path": "src/reanchor/ruler/ruler_vt.py",
+      "source": "OpenCompass/opencompass/datasets/ruler/ruler_vt.py",
+      "source_sha256": "0501a09f88ec6bd919019a5be8516febee1bffe5229b7b174a1d35df2607c73a"
+    },
+    {
+      "path": "src/reanchor/ruler/ruler_fwe.py",
+      "source": "OpenCompass/opencompass/datasets/ruler/ruler_fwe.py",
+      "source_sha256": "c900418620df5fb25363d9a0eda4fa5cf42ca4fb272772ee03ef006880ace194"
+    },
+    {
+      "path": "src/reanchor/ruler/ruler_cwe.py",
+      "source": "OpenCompass/opencompass/datasets/ruler/ruler_cwe.py",
+      "source_sha256": "bf4a5b2e9168dc90030f420f9afda2a7f8c59cfe31306c46f55ee2dc4269edc3"
+    },
+    {
+      "path": "licenses/VeOmni.txt",
+      "source": "VeOmni/LICENSE",
+      "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "licenses/dInfer.txt",
+      "source": "dInfer/LICENSE",
+      "source_sha256": "62f1aefe5a00ddc91541b3ddc7922f0508f10911431bebffa6b98c434b07c0b3"
+    },
+    {
+      "path": "licenses/OpenCompass.txt",
+      "source": "OpenCompass/LICENSE",
+      "source_sha256": "ba92da766daca067645bd126edb60c63ff55079316bacc91d4831e61fed6d7b0"
+    },
+    {
+      "path": "LICENSE",
+      "source": "VeOmni/LICENSE (Apache-2.0 text)",
+      "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

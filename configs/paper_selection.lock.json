@@ -1,0 +1,15 @@
+{
+  "source_manifest_sha256": "7c059f673b4b782b0d47b3c485225ed2fe617870bc997f350592469f92760285",
+  "selected_records_sha256": "2fff7ffe2dfd0a3545d6ceb58e7a58fd61898e61edf1724cddb4412b0c2cadad",
+  "count": 10000,
+  "seed": 42,
+  "max_length": 16384,
+  "stats": {
+    "min_tokens": 55,
+    "max_tokens": 16381,
+    "mean_tokens": 4193.1894,
+    "source_occurrences": 1819536,
+    "length_eligible": 1561989,
+    "unique_payloads": 9957
+  }
+}

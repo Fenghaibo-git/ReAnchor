@@ -1,0 +1,24 @@
+ReAnchor public reproduction package
+
+This package contains components derived from:
+
+* VeOmni, Copyright 2025 ByteDance Ltd. and/or its affiliates, Apache-2.0.
+  https://github.com/ByteDance-Seed/VeOmni
+* dInfer, Apache-2.0.
+  https://github.com/inclusionAI/dInfer
+* OpenCompass, Apache-2.0.
+  https://github.com/open-compass/opencompass
+
+Original copyright headers are retained. Full upstream license texts are in
+licenses/. VENDORED_SOURCES.json records the source snapshot and imported hashes.
+Release modifications are described in docs/PROTOCOL.md.
+
+Model weights and dataset payloads are not distributed in this code repository.
+Their own licenses apply. In particular, the Step-3.5-Flash-SFT dataset card
+states that both Apache-2.0 and CC-BY-NC-2.0 apply simultaneously; the code's
+Apache-2.0 license does not replace that dataset license.
+https://huggingface.co/datasets/stepfun-ai/Step-3.5-Flash-SFT
+
+Qwen3 model terms: https://huggingface.co/Qwen/Qwen3-1.7B
+RULER and source datasets retain their respective upstream terms.
+

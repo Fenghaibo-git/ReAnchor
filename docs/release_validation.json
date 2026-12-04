@@ -1,0 +1,167 @@
+{
+  "validation_date": "2026-12-04",
+  "hardware": "8 x NVIDIA A100-SXM4-80GB",
+  "python": "3.10",
+  "torch": "2.12.1+cu126",
+  "transformers": "5.9.0",
+  "tests": {
+    "cpu_cuda_passed": 78,
+    "skipped": 0,
+    "warnings": 16,
+    "fsspec_compatibility_overlay": "2026.4.0",
+    "relocated_source_cpu_passed": 69,
+    "relocated_source_skipped": 9,
+    "relocated_skip_reasons": [
+      "CUDA unavailable",
+      "real model/tokenizer assets unavailable"
+    ]
+  },
+  "paper_profile": {
+    "full_training_executed": false,
+    "full_evaluation_executed": false,
+    "config_resolution": {
+      "epochs": 2,
+      "updates_per_epoch": 1250,
+      "optimizer_updates": 2500,
+      "online_wandb_required": true
+    },
+    "selected_data": {
+      "source_manifest_sha256": "7c059f673b4b782b0d47b3c485225ed2fe617870bc997f350592469f92760285",
+      "selected_records_sha256": "2fff7ffe2dfd0a3545d6ceb58e7a58fd61898e61edf1724cddb4412b0c2cadad",
+      "count": 10000,
+      "seed": 42,
+      "max_length": 16384,
+      "stats": {
+        "min_tokens": 55,
+        "max_tokens": 16381,
+        "mean_tokens": 4193.1894,
+        "source_occurrences": 1819536,
+        "length_eligible": 1561989,
+        "unique_payloads": 9957
+      }
+    },
+    "prepared_ruler_questions": 800
+  },
+  "training_implementation_sha256": "a93ff7c4b48d9e2f96f40fc7e22915e409331462cae831d606a7855540814116",
+  "inference_implementation_sha256": "1938972b56a5c7cfaf3251e6cea9e5585caa5bba9a4a2c78ffa16ac777ddd9b5",
+  "short_runs": {
+    "smoke": {
+      "training/bd/TRAINING_SUCCESS.json": {
+        "steps": 2,
+        "max_measured_step_seconds": 20.476679231971502,
+        "marker_sha256": "9bc4bf0b2c40e7b47a87a7d999fbcc7d7788c904d60c4785b25905cdc494387a",
+        "training_contract_sha256": "cc49565a1b1a5aacdd636f297e31237ff572e55adeb252f2028336e0aeaa9e4e",
+        "metrics_sha256": "3a1b9600257225e20b151c1d8da2c6edb0ee2405adf2fa9f682259bca0c0b26d",
+        "hf_files": {
+          "model-00002-of-00002.safetensors": "9f10bfcbeaa37a5988c9dfa46cebc7a0f42816b72e54457780ad423d50ed4408",
+          "model-00001-of-00002.safetensors": "5f43c6e866aba00ffd605562685ad3d12cf3538d15f0401535cc99f2be54fd16",
+          "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+          "config.json": "9b55ab66f7912df162744d5c38d0415780a846dcb52dca355b61fd59312582ab",
+          "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+          "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b",
+          "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021"
+        }
+      },
+      "training/reanchor0/TRAINING_SUCCESS.json": {
+        "steps": 2,
+        "max_measured_step_seconds": 28.757904028519988,
+        "marker_sha256": "627b81a8743f62a9d27d17f05e34ddeaf2729edbbd084d92fe5625674f9ab90c",
+        "training_contract_sha256": "c76edfa1100dd35f20258c2f60ee72bead65424d3f8574625355b9458d1e55ab",
+        "metrics_sha256": "8fdeb30adbf75c806f7c17a556508ef965febefdfe5cabd43eac4f5598aa91e6",
+        "hf_files": {
+          "model-00002-of-00002.safetensors": "4ed64ef2319996d4de5a299587707104e3492b6aa01c39d3732ceeada67fa8b4",
+          "model-00001-of-00002.safetensors": "68e3508151f1e8f652c847dc8928bd748cf5b987a977a1f567d4177582e96985",
+          "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+          "config.json": "b6fdb1ecf5e273f527d50565372ad0a630ad7bac7398fef4e1fd3c1cf27c318a",
+          "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+          "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b",
+          "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021"
+        }
+      },
+      "training/reanchor4/TRAINING_SUCCESS.json": {
+        "steps": 2,
+        "max_measured_step_seconds": 13.885036114603281,
+        "marker_sha256": "ddea00e4cd7ca59305ef14493f03d4f8f1a64576f893429b1a7b159937ea7707",
+        "training_contract_sha256": "b8ca3605f7ebbca9d8338c0ffe063c4787df714aa2520d9a924c585e548c4f8c",
+        "metrics_sha256": "711c0a2c6fa1922924bc173e8319c22f0b61e3df54b02c91078eb05596903f37",
+        "hf_files": {
+          "model-00002-of-00002.safetensors": "2eb031296ca32d6949e7b520102cca41ccf2a4febd4fe148434145225947d932",
+          "model-00001-of-00002.safetensors": "fcb09b992d620d18ef3bc8be31b5b92a44df3ee05c3fe7a654b744849dec7021",
+          "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+          "config.json": "e7d519266a884d0f7298da9b089e23ff881fad28ef5c3925102e5b9f4c9a70a9",
+          "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+          "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b",
+          "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021"
+        }
+      }
+    },
+    "qualification": {
+      "qualification/bd/TRAINING_SUCCESS.json": {
+        "steps": 2,
+        "max_measured_step_seconds": 26.26258028484881,
+        "marker_sha256": "f552b0141e1a8a155382237de04aab97e894ad127a5a7a415661a414bd54fddf",
+        "training_contract_sha256": "d7b4a6b7d1bed50f1c8e90d3ccedbe69b6acb32517bfd857878eb238f0454721",
+        "metrics_sha256": "9c92acc9813bf6a9b3f09f5b3121f556546c9adbfad8ba121cbcb100be9e33fb",
+        "hf_files": {
+          "model-00002-of-00002.safetensors": "7323856fbfbf2ae33f701f0ea7e3cbe8de2ee046fdc29f4b5bde04c03e0c05b7",
+          "model-00001-of-00002.safetensors": "219fb5c76ef7a9e0593917b03d7ce277f45b1824817263dd647e25fc2cf1c674",
+          "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+          "config.json": "9b55ab66f7912df162744d5c38d0415780a846dcb52dca355b61fd59312582ab",
+          "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+          "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b",
+          "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021"
+        }
+      }
+    },
+    "resume": {
+      "training/bd/TRAINING_SUCCESS.json": {
+        "steps": 2,
+        "max_measured_step_seconds": 12.515588311478496,
+        "marker_sha256": "15a92b8c18132a721bd535e11a473773065dedbf4eeb6f43d2cc8bbe8c2e7209",
+        "training_contract_sha256": "cc49565a1b1a5aacdd636f297e31237ff572e55adeb252f2028336e0aeaa9e4e",
+        "metrics_sha256": "3a1b9600257225e20b151c1d8da2c6edb0ee2405adf2fa9f682259bca0c0b26d",
+        "hf_files": {
+          "model-00002-of-00002.safetensors": "c3f8571923277705dbe97f713a7f55d01c5642681cd226afcea0dec4e8db4e4b",
+          "model-00001-of-00002.safetensors": "f2a6b2edb81b0f948074350844929850efbff2bbb7c4af929076c10fd674e417",
+          "model.safetensors.index.json": "e87183c83cf64d2b79a11a76a8cba7e814b6769d745f0f5c08a7eab338e4d864",
+          "config.json": "9b55ab66f7912df162744d5c38d0415780a846dcb52dca355b61fd59312582ab",
+          "chat_template.jinja": "cc90a26065c37f70fd723df8829f300dcab843191b107dd5bdf1e8b3e2e9d6c4",
+          "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b",
+          "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021"
+        }
+      }
+    }
+  },
+  "resume_weight_comparison": {
+    "tensor_count": 311,
+    "elements": 2031739904,
+    "different_elements": 16227,
+    "max_abs_difference": 2.384185791015625e-07,
+    "squared_difference": 2.1379014205863448e-10,
+    "squared_reference": 6888163.557512323,
+    "both_finite": true,
+    "relative_l2_difference": 5.571114861514007e-09
+  },
+  "smoke_evaluation": {
+    "conditions": 3,
+    "task_cases": 24,
+    "predictions": 48,
+    "mean_8": {
+      "bd": 0.0,
+      "reanchor0": 0.0,
+      "reanchor4": 0.0
+    },
+    "completed_inference_reused_without_modification": true,
+    "paper_quality_claim": false
+  },
+  "dependency_validation": {
+    "full_new_environment_training_executed": false,
+    "fsspec_2026_4_0_parquet_records_loaded": 10000,
+    "requirements_lock_sha256": "3e0699409a8fbeb1b8844938dbbcee8e45448bceeb3f8aea2978c7dcad56c4a2",
+    "locked_distributions": 110,
+    "final_lock_pip_dry_run": "passed using the tested environment plus isolated fsspec overlay; no index or installation required",
+    "all_installed_versions_match_final_lock": true,
+    "fresh_public_resolution": "succeeded for the initial root-pinned specification; five subsequently pinned transitive versions were checked against the tested environment",
+    "fresh_complete_environment_installation": false
+  }
+}
