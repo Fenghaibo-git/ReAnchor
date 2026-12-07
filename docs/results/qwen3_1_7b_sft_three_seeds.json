@@ -68,7 +68,8 @@
     "within_run": "unweighted arithmetic mean of eight unrounded task percentages",
     "across_runs": "unweighted arithmetic mean across seeds 43, 44 and 45",
     "dispersion": "sample standard deviation across the three reported runs, ddof=1",
-    "delta_unit": "percentage points"
+    "delta_unit": "percentage points",
+    "table_values": "reported_mean_8; aggregate statistics use the full-precision mean_8 values"
   },
   "results": [
     {
@@ -95,7 +96,8 @@
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
           },
-          "evaluation_source": "qwen3_1_7b_bd_seed43_reassessment_20261101"
+          "evaluation_source": "qwen3_1_7b_bd_seed43_reassessment_20261101",
+          "reported_mean_8": "61.18"
         },
         "reanchor0": {
           "mean_8": 71.70208333333333,
@@ -118,7 +120,8 @@
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
           },
-          "evaluation_source": "qwen3_1_7b_reanchor_seed43_flex_retrain_20261031/evaluation"
+          "evaluation_source": "qwen3_1_7b_reanchor_seed43_flex_retrain_20261031/evaluation",
+          "reported_mean_8": "71.70"
         }
       },
       "reanchor0_minus_bd_pp": 10.522916666666667
@@ -147,7 +150,8 @@
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
           },
-          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed44"
+          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed44",
+          "reported_mean_8": "64.52"
         },
         "reanchor0": {
           "mean_8": 71.76458333333333,
@@ -170,7 +174,8 @@
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
           },
-          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed44"
+          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed44",
+          "reported_mean_8": "71.77"
         }
       },
       "reanchor0_minus_bd_pp": 7.25
@@ -199,7 +204,8 @@
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
           },
-          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed45"
+          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed45",
+          "reported_mean_8": "64.55"
         },
         "reanchor0": {
           "mean_8": 71.79166666666667,
@@ -222,7 +228,8 @@
             "tokenizer.json": "1dfa298373ed8586eee2a9db4fe2b96b858d59a5829d81943f0e3f4d480b0021",
             "tokenizer_config.json": "b2129a7922e2409043b01c452e2e238485160aed83acb859fae50057d27d0c0b"
           },
-          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed45"
+          "evaluation_source": "qwen3_1_7b_bd_reanchor_seed43_44_45_original_ruler16k_gen1024_20261028/seed45",
+          "reported_mean_8": "71.79"
         }
       },
       "reanchor0_minus_bd_pp": 7.239583333333329

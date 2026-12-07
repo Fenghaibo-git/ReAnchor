@@ -9,12 +9,12 @@ Each uses the same 10,000 SFT records, two epochs and 2,500 optimizer updates.
 | Training seed | Standard BD | ReAnchor@0 | Gain (percentage points) |
 |---|---:|---:|---:|
 | 43 | 61.18 | **71.70** | +10.52 |
-| 44 | 64.51 | **71.76** | +7.25 |
+| 44 | 64.52 | **71.77** | +7.25 |
 | 45 | 64.55 | **71.79** | +7.24 |
 | **Mean ± SD** | **63.42 ± 1.94** | **71.75 ± 0.05** | **+8.34 ± 1.89** |
 
-Scores are percentages. Each run's Mean-8 is the direct arithmetic mean of
-eight unrounded task scores. Across-run statistics use the three unrounded
+Scores are percentages. The table uses the reported Mean-8 values for each
+run, averaging eight task scores. Across-run statistics use the three unrounded
 Mean-8 values. SD is the sample standard deviation with `ddof=1`; the gain
 column uses the three paired ReAnchor-minus-BD differences before rounding.
 
