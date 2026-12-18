@@ -193,6 +193,25 @@ training contract before `torchrun`.
 - `src/reanchor/pipeline.py`: one-command orchestration and stage dependencies.
 - `tests/`: visibility, cache parity, noising, supervision, recovery and evaluation regressions.
 
+## Acknowledgments
+
+We thank the following projects for their code and methods:
+
+| Project | Role in ReAnchor |
+|---|---|
+| [dFactory](https://github.com/inclusionAI/dFactory) | Block-diffusion training reference, including the `[noisy, clean]` two-view attention layout. |
+| [dInfer](https://github.com/inclusionAI/dInfer) | Inference framework behind our Qwen3 block-diffusion integration, packaged in `vendor/dinfer`. |
+| [VeOmni](https://github.com/ByteDance-Seed/VeOmni) | Distributed training runtime and checkpoint management, packaged in `vendor/veomni`. |
+| [Transformers](https://github.com/huggingface/transformers) | Qwen3 model implementation, tokenizer and model loading. |
+| [PyTorch](https://github.com/pytorch/pytorch) | FSDP2, FlexAttention, SDPA and distributed checkpointing. |
+| [OpenCompass](https://github.com/open-compass/opencompass) | RULER task generators adapted in `src/reanchor/ruler`. |
+| [RULER](https://github.com/NVIDIA/RULER) | Original long-context evaluation benchmark. |
+
+The example uses [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) model
+weights and [Step-3.5-Flash-SFT](https://huggingface.co/datasets/stepfun-ai/Step-3.5-Flash-SFT)
+training data. We thank their authors for making these resources available.
+
 Code is licensed under Apache-2.0. Original copyright notices and third-party
-licenses are retained. `VENDORED_SOURCES.json` records imported source hashes;
+licenses are retained; see [NOTICE](NOTICE).
+[VENDORED_SOURCES.json](VENDORED_SOURCES.json) records imported source hashes;
 release changes are described in [PROTOCOL.md](docs/PROTOCOL.md).

@@ -103,5 +103,27 @@ bash scripts/reproduce.sh --stage evaluate --conditions bd --run-name qwen3-bd-s
 - `summary.json`：各条件的 Mean-8；`SUMMARY_SUCCESS.json` 绑定完成产物哈希。
 
 训练数据与缓存存放在资产目录的 `datasets/`，原始模型和 tokenizer 派生物存放
-在 `models/`，不写进代码仓库。代码使用 Apache-2.0；数据与模型沿用各自的上游
-许可，见 [NOTICE](NOTICE)。
+在 `models/`，不写进代码仓库。
+
+## 上游项目与致谢
+
+感谢以下项目提供的代码与方法：
+
+| 项目 | 在 ReAnchor 中的用途 |
+|---|---|
+| [dFactory](https://github.com/inclusionAI/dFactory) | 块扩散训练参考，包括 `[noisy, clean]` 双视图注意力布局。 |
+| [dInfer](https://github.com/inclusionAI/dInfer) | Qwen3 块扩散推理集成所基于的框架，相关实现包含在 `vendor/dinfer` 中。 |
+| [VeOmni](https://github.com/ByteDance-Seed/VeOmni) | 分布式训练框架与 checkpoint 管理，相关代码包含在 `vendor/veomni` 中。 |
+| [Transformers](https://github.com/huggingface/transformers) | Qwen3 模型实现、tokenizer 与模型加载。 |
+| [PyTorch](https://github.com/pytorch/pytorch) | FSDP2、FlexAttention、SDPA 与分布式 checkpoint。 |
+| [OpenCompass](https://github.com/open-compass/opencompass) | RULER 任务生成器，适配代码位于 `src/reanchor/ruler`。 |
+| [RULER](https://github.com/NVIDIA/RULER) | 原始长上下文评测基准。 |
+
+示例使用 [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) 模型权重和
+[Step-3.5-Flash-SFT](https://huggingface.co/datasets/stepfun-ai/Step-3.5-Flash-SFT)
+训练数据，感谢相关团队的开放贡献。
+
+代码使用 Apache-2.0，保留上游版权声明；数据与模型沿用各自的上游许可，见
+[NOTICE](NOTICE)。导入代码的来源与哈希见
+[VENDORED_SOURCES.json](VENDORED_SOURCES.json)，发布版改动见
+[协议说明](docs/PROTOCOL.md)。

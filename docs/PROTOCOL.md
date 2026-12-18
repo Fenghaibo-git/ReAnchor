@@ -103,7 +103,10 @@ scoring repairs do not silently change the experiment definition.
 
 - [Qwen3-1.7B model](https://huggingface.co/Qwen/Qwen3-1.7B)
 - [Step-3.5-Flash-SFT data and compiled format](https://huggingface.co/datasets/stepfun-ai/Step-3.5-Flash-SFT)
+- [dFactory](https://github.com/inclusionAI/dFactory) — block-diffusion training reference, including the two-view attention layout.
 - [VeOmni](https://github.com/ByteDance-Seed/VeOmni)
 - [dInfer](https://github.com/inclusionAI/dInfer)
+- [Transformers](https://github.com/huggingface/transformers)
+- [PyTorch](https://github.com/pytorch/pytorch)
 - [OpenCompass](https://github.com/open-compass/opencompass)
 - [RULER](https://github.com/NVIDIA/RULER)
